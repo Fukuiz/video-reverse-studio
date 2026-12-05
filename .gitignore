@@ -1,0 +1,32 @@
+# Secrets and browser jars. Never commit these.
+.env
+.env.*
+*.env
+cookies.txt
+*cookies*
+
+# Job output, reference clips, and captured frames.
+out/
+runs/
+work/
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mpg
+*.mpeg
+*.ts
+survey_sheet.jpg
+*_sheet.jpg
+*.part
+*.ytdl
+
+# Python and OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

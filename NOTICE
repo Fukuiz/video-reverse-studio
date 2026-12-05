@@ -1,0 +1,79 @@
+video-reverse-studio
+Copyright 2026 Fukuiz
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+This skill is a new work by Fukuiz. It joins four open-source skills into one
+pipeline. It does not copy their SKILL.md text. The notes below say which
+file comes from which project, and what was changed.
+
+1. rea-video
+   Copyright 2026 JuneYaooo
+   Apache License, Version 2.0
+   https://github.com/JuneYaooo/rea-video
+   Unmodified license: THIRD_PARTY_LICENSES/rea-video-APACHE-2.0.txt
+   Upstream NOTICE text: "rea-video. Copyright 2026 JuneYaooo. Licensed under
+   the Apache License, Version 2.0."
+   Adaptation: stage 2 runs the rea-video CLI (decompose, review, apply-review)
+   on the file stage 1 already acquired. scripts/vrs.py passes --no-packaging,
+   --lang, and --vlm through when asked. No rea-video source file is vendored.
+   This skill reads VIDEO.md, video/look.md, and video/rhythm.md, and it does
+   not download the video again inside decompose.
+
+2. watch (repository bradautomates/claude-video)
+   Copyright (c) 2026 Bradley Bonanno
+   MIT License
+   https://github.com/bradautomates/claude-video
+   Unmodified license: THIRD_PARTY_LICENSES/claude-video-MIT.txt
+   The MIT terms require this copyright and permission notice to travel with
+   substantial portions of that software. This repository does not copy
+   skills/watch/scripts. Stage 1 is new code in scripts/vrs.py: one yt-dlp
+   download, scene-change sampling, near-duplicate removal, and a single
+   contact sheet. That sampling idea is adapted from watch.
+
+3. cinematic-skills (shot-director and still-to-film)
+   Copyright (c) 2026 AustinZ21
+   MIT License
+   https://github.com/AustinZ21/cinematic-skills
+   Unmodified license: THIRD_PARTY_LICENSES/cinematic-skills-MIT.txt
+   The six-layer shot, the sealed camera move, and choosing a move because
+   the scene needs it follow the structure of Adrian Punk's guide
+   (@AdrianPunk115, https://x.com/AdrianPunk115), as credited by AustinZ21
+   in shot-director. references/shot-grammar.md and references/output-modes.md
+   are new short text. They do not reproduce Adrian Punk's posts or the
+   shot-director move catalog, templates, or cheat sheets.
+   still-to-film is named only as the route for a camera move on a still
+   plate. Its scripts, templates, and demo assets are not included.
+
+4. webapp-testing
+   Part of https://github.com/anthropics/skills (skills/webapp-testing)
+   Apache License, Version 2.0
+   Unmodified license: THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt
+   scripts/with_server.py is an unmodified copy of
+   skills/webapp-testing/scripts/with_server.py.
+   scripts/vrs.py qa is new. It follows that skill's pattern: open a local
+   page, wait until networkidle, then screenshot. The upstream examples are
+   not included.
+
+Original files in this repository
+- SKILL.md
+- README.md
+- NOTICE
+- scripts/vrs.py
+- scripts/setup.sh
+- scripts/setup.ps1
+- references/shot-grammar.md
+- references/look-checklist.md
+- references/qa-patterns.md
+- references/output-modes.md
+
+Unmodified third-party files
+- scripts/with_server.py
+- THIRD_PARTY_LICENSES/rea-video-APACHE-2.0.txt
+- THIRD_PARTY_LICENSES/claude-video-MIT.txt
+- THIRD_PARTY_LICENSES/cinematic-skills-MIT.txt
+- THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt
+
+LICENSE is the Apache License, Version 2.0, which this combined work uses
+because it can include MIT and Apache-2.0 material when those notices stay
+with the work.
