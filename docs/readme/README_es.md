@@ -10,14 +10,14 @@
 
 **Analiza cualquier video en una sola pasada. Entrega resultados nivel director.**
 
-Una sola skill para acciÃƒÂ³n real, anuncios, reseÃƒÂ±as, clips de cine, video IA, animaciÃƒÂ³n 2D/3D,<br />
-motion graphics y grabaciones de pantalla Ã¢â‚¬â€ descargado una vez, analizado en cuatro etapas.
+Una sola skill para acción real, anuncios, reseñas, clips de cine, video IA, animación 2D/3D,<br />
+motion graphics y grabaciones de pantalla — descargado una vez, analizado en cuatro etapas.
 
 [![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
 [![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](../../LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
-<sub>[English](../../README.md) Ã‚Â· [Ã Â¹â€žÃ Â¸â€”Ã Â¸Â¢](README_th.md) Ã‚Â· [Ã§Â®â‚¬Ã¤Â½â€œÃ¤Â¸Â­Ã¦â€“â€¡](README_zh.md) Ã‚Â· [Ã§Â¹ÂÃ©Â«â€Ã¤Â¸Â­Ã¦â€“â€¡](README_zh-TW.md) Ã‚Â· [Ã¦â€”Â¥Ã¦Å“Â¬Ã¨ÂªÅ¾](README_ja.md) Ã‚Â· [Ã­â€¢Å“ÃªÂµÂ­Ã¬â€“Â´](README_ko.md) Ã‚Â· [TiÃ¡ÂºÂ¿ng ViÃ¡Â»â€¡t](README_vi.md) Ã‚Â· **EspaÃƒÂ±ol** Ã‚Â· [FranÃƒÂ§ais](README_fr.md) Ã‚Â· [Deutsch](README_de.md) Ã‚Â· [PortuguÃƒÂªs (Brasil)](README_pt-BR.md) Ã‚Â· [Bahasa Indonesia](README_id.md)</sub>
+<sub>[English](../../README.md) · [ไทย](README_th.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Tiếng Việt](README_vi.md) · **Español** · [Français](README_fr.md) · [Deutsch](README_de.md) · [Português (Brasil)](README_pt-BR.md) · [Bahasa Indonesia](README_id.md)</sub>
 
 <br />
 
@@ -25,9 +25,9 @@ motion graphics y grabaciones de pantalla Ã¢â‚¬â€ descargado una vez,
 
 <br /><br />
 
-<img src="../../docs/assets/readme/hero.jpg" alt="VRS analizando un video de referencia para un agente de programaciÃƒÂ³n" width="1000" />
+<img src="../../docs/assets/readme/hero.jpg" alt="VRS analizando un video de referencia para un agente de programación" width="1000" />
 
-<sub>VRS analizando un clip de referencia para un agente de IA Ã¢â‚¬â€ hoja de contacto, look lock, ritmo de corte y entregables de direcciÃƒÂ³n.</sub>
+<sub>VRS analizando un clip de referencia para un agente de IA — hoja de contacto, look lock, ritmo de corte y entregables de dirección.</sub>
 
 </div>
 
@@ -38,8 +38,8 @@ motion graphics y grabaciones de pantalla Ã¢â‚¬â€ descargado una vez,
 </p>
 
 1. **Acquire:** Descarga una URL una vez con `yt-dlp` o usa un archivo local para generar `survey_sheet.jpg`.
-2. **Forensics:** Ejecuta `rea-video decompose` (`--no-packaging` omite subtÃƒÂ­tulos y stickers) y lee `VIDEO.md`, `video/look.md` y `video/rhythm.md`.
-3. **Direct:** Redacta el entregable elegido en lenguaje de direcciÃƒÂ³n con `references/shot-grammar.md`.
+2. **Forensics:** Ejecuta `rea-video decompose` (`--no-packaging` omite subtítulos y stickers) y lee `VIDEO.md`, `video/look.md` y `video/rhythm.md`.
+3. **Direct:** Redacta el entregable elegido en lenguaje de dirección con `references/shot-grammar.md`.
 4. **QA:** Captura vistas previas con Playwright mediante `scripts/with_server.py`.
 
 ## Modos de entrega
@@ -47,19 +47,19 @@ motion graphics y grabaciones de pantalla Ã¢â‚¬â€ descargado una vez,
 | Modo | Salida | Uso ideal |
 |---|---|---|
 | `prompt` | AI Video Prompt Pack | Veo, Sora, Kling, Runway, Seedance, Hailuo, MiniMax |
-| `shoot` | Plano de rodaje | CÃƒÂ¡mara, lente, esquema de iluminaciÃƒÂ³n, etalonaje, ritmo y utilerÃƒÂ­a |
-| `code` | EspecificaciÃƒÂ³n Remotion / Three.js / HyperFrames | Crear escenas en cÃƒÂ³digo y verificar con Playwright |
-| `clone` | FÃƒÂ³rmula de estilo | Nuevo video con contenido original manteniendo estructura, color y ritmo |
+| `shoot` | Plano de rodaje | Cámara, lente, esquema de iluminación, etalonaje, ritmo y utilería |
+| `code` | Especificación Remotion / Three.js / HyperFrames | Crear escenas en código y verificar con Playwright |
+| `clone` | Fórmula de estilo | Nuevo video con contenido original manteniendo estructura, color y ritmo |
 
 ## Ejemplos visuales
 
-### Anuncio Ã¢â€ â€™ Plano de rodaje y esquema de iluminaciÃƒÂ³n (`--mode shoot`)
+### Anuncio → Plano de rodaje y esquema de iluminación (`--mode shoot`)
 
-<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS generando un plano de iluminaciÃƒÂ³n de 3 puntos y especificaciones de cÃƒÂ¡mara" width="850" />
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS generando un plano de iluminación de 3 puntos y especificaciones de cámara" width="850" />
 
-### Motion ad Ã¢â€ â€™ EspecificaciÃƒÂ³n Remotion / Three.js + Playwright QA (`--mode code`)
+### Motion ad → Especificación Remotion / Three.js + Playwright QA (`--mode code`)
 
-<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS generando cÃƒÂ³digo Remotion y validando fotogramas clave con Playwright QA" width="850" />
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS generando código Remotion y validando fotogramas clave con Playwright QA" width="850" />
 
 ## Empezar
 
@@ -73,4 +73,4 @@ bash scripts/setup.sh --with-rea --with-playwright
 .\scripts\setup.ps1 --with-rea --with-playwright
 ```
 
-Autor: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz)) Ã‚Â· Licencia **Apache-2.0** Ã‚Â· Ver [NOTICE](../../NOTICE).
+Autor: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz)) · Licencia **Apache-2.0** · Ver [NOTICE](../../NOTICE).

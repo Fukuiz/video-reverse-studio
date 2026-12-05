@@ -11,13 +11,13 @@
 **Bedah video apa pun dalam sekali jalan. Hasilkan deliverable sekelas sutradara.**
 
 Satu skill untuk live action, iklan, ulasan produk, klip film, video AI, animasi 2D/3D,<br />
-motion graphics, dan rekaman layar Ã¢â‚¬â€ cukup unduh sekali, dianalisis dalam empat tahap.
+motion graphics, dan rekaman layar — cukup unduh sekali, dianalisis dalam empat tahap.
 
 [![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
 [![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](../../LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
-<sub>[English](../../README.md) Ã‚Â· [Ã Â¹â€žÃ Â¸â€”Ã Â¸Â¢](README_th.md) Ã‚Â· [Ã§Â®â‚¬Ã¤Â½â€œÃ¤Â¸Â­Ã¦â€“â€¡](README_zh.md) Ã‚Â· [Ã§Â¹ÂÃ©Â«â€Ã¤Â¸Â­Ã¦â€“â€¡](README_zh-TW.md) Ã‚Â· [Ã¦â€”Â¥Ã¦Å“Â¬Ã¨ÂªÅ¾](README_ja.md) Ã‚Â· [Ã­â€¢Å“ÃªÂµÂ­Ã¬â€“Â´](README_ko.md) Ã‚Â· [TiÃ¡ÂºÂ¿ng ViÃ¡Â»â€¡t](README_vi.md) Ã‚Â· [EspaÃƒÂ±ol](README_es.md) Ã‚Â· [FranÃƒÂ§ais](README_fr.md) Ã‚Â· [Deutsch](README_de.md) Ã‚Â· [PortuguÃƒÂªs (Brasil)](README_pt-BR.md) Ã‚Â· **Bahasa Indonesia**</sub>
+<sub>[English](../../README.md) · [ไทย](README_th.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Tiếng Việt](README_vi.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Português (Brasil)](README_pt-BR.md) · **Bahasa Indonesia**</sub>
 
 <br />
 
@@ -27,7 +27,7 @@ motion graphics, dan rekaman layar Ã¢â‚¬â€ cukup unduh sekali, dianal
 
 <img src="../../docs/assets/readme/hero.jpg" alt="VRS menganalisis video referensi untuk coding agent" width="1000" />
 
-<sub>VRS menganalisis klip referensi untuk AI coding agent Ã¢â‚¬â€ contact sheet, look lock, ritme potongan, dan deliverable sutradara dalam sekali jalan.</sub>
+<sub>VRS menganalisis klip referensi untuk AI coding agent — contact sheet, look lock, ritme potongan, dan deliverable sutradara dalam sekali jalan.</sub>
 
 </div>
 
@@ -53,11 +53,11 @@ motion graphics, dan rekaman layar Ã¢â‚¬â€ cukup unduh sekali, dianal
 
 ## Contoh Visual
 
-### Iklan Ã¢â€ â€™ Cetak biru syuting & tata cahaya (`--mode shoot`)
+### Iklan → Cetak biru syuting & tata cahaya (`--mode shoot`)
 
 <img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS menghasilkan diagram tata cahaya 3 titik dan spesifikasi kamera" width="850" />
 
-### Motion ad Ã¢â€ â€™ Spesifikasi Remotion / Three.js + Playwright QA (`--mode code`)
+### Motion ad → Spesifikasi Remotion / Three.js + Playwright QA (`--mode code`)
 
 <img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS menghasilkan kode Remotion dan memverifikasi pratinjau dengan Playwright QA" width="850" />
 
@@ -73,4 +73,4 @@ bash scripts/setup.sh --with-rea --with-playwright
 .\scripts\setup.ps1 --with-rea --with-playwright
 ```
 
-Pembuat: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz)) Ã‚Â· Lisensi **Apache-2.0** Ã‚Â· Lihat [NOTICE](../../NOTICE).
+Pembuat: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz)) · Lisensi **Apache-2.0** · Lihat [NOTICE](../../NOTICE).

@@ -8,117 +8,117 @@
 
 # VRS: Video Reverse Studio
 
-**Ã¤Â¸â‚¬Ã¦Â¬Â¡Ã¨Â§Â£Ã¦Å¾ÂÃ¤Â»Â»Ã¦â€žÂÃ¥Â½Â±Ã§â€°â€¡Ã¯Â¼Å’Ã§â€ºÂ´Ã¦Å½Â¥Ã¤ÂºÂ¤Ã¤Â»ËœÃ¥Â°Å½Ã¦Â¼â€Ã§Â´Å¡Ã¦Ë†ÂÃ¦Å¾Å“Ã£â‚¬â€š**
+**一次解析任意影片，直接交付導演級成果。**
 
-Ã¥â€“Â®Ã¤Â¸â‚¬Ã¦Å â‚¬Ã¨Æ’Â½Ã¦Â¶ÂµÃ¨â€œâ€¹Ã¥Â¯Â¦Ã¦â€¹ÂÃ£â‚¬ÂÃ¥Â»Â£Ã¥â€˜Å Ã£â‚¬ÂÃ§â€Â¢Ã¥â€œÂÃ¨Â©â€¢Ã¦Â¸Â¬Ã£â‚¬ÂÃ¥Â½Â±Ã¨Â¦â€“Ã§â€°â€¡Ã¦Â®ÂµÃ£â‚¬ÂAI Ã¥Â½Â±Ã§â€°â€¡Ã£â‚¬Â2D/3D Ã¥â€¹â€¢Ã§â€¢Â«Ã£â‚¬Â<br />
-Ã¥â€¹â€¢Ã¦â€¦â€¹Ã¥Å“â€“Ã¥Â½Â¢Ã¨Ë†â€¡Ã¨Å¾Â¢Ã¥Â¹â€¢Ã©Å’â€žÃ¥Â½Â± Ã¢â‚¬â€Ã¢â‚¬â€ Ã¥Æ’â€¦Ã©Å“â‚¬Ã¤Â¸â€¹Ã¨Â¼â€°Ã¤Â¸â‚¬Ã¦Â¬Â¡Ã¯Â¼Å’Ã¥â€ºâ€ºÃ©Å¡Å½Ã¦Â®ÂµÃ¥Â®Å’Ã¦Ë†ÂÃ¥Â°Ë†Ã¦Â¥Â­Ã¦â€¹â€ Ã¨Â§Â£Ã£â‚¬â€š
+單一技能涵蓋實拍、廣告、產品評測、影視片段、AI 影片、2D/3D 動畫、<br />
+動態圖形與螢幕錄影 —— 僅需下載一次，四階段完成專業拆解。
 
 [![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
 [![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](../../LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Agents](https://img.shields.io/badge/agents-Antigravity%20%7C%20Codex%20%7C%20Claude%20Code%20%7C%20Cursor-1f2937?style=flat-square)](#Ã§â€šÂº-ai-Ã§Â·Â¨Ã§Â¨â€¹Ã¥Å Â©Ã¦â€°â€¹Ã¥Â®â€°Ã¨Â£Â)
+[![Agents](https://img.shields.io/badge/agents-Antigravity%20%7C%20Codex%20%7C%20Claude%20Code%20%7C%20Cursor-1f2937?style=flat-square)](#為-ai-編程助手安裝)
 
-<sub>[English](../../README.md) Ã‚Â· [Ã Â¹â€žÃ Â¸â€”Ã Â¸Â¢](README_th.md) Ã‚Â· [Ã§Â®â‚¬Ã¤Â½â€œÃ¤Â¸Â­Ã¦â€“â€¡](README_zh.md) Ã‚Â· **Ã§Â¹ÂÃ©Â«â€Ã¤Â¸Â­Ã¦â€“â€¡** Ã‚Â· [Ã¦â€”Â¥Ã¦Å“Â¬Ã¨ÂªÅ¾](README_ja.md) Ã‚Â· [Ã­â€¢Å“ÃªÂµÂ­Ã¬â€“Â´](README_ko.md) Ã‚Â· [TiÃ¡ÂºÂ¿ng ViÃ¡Â»â€¡t](README_vi.md) Ã‚Â· [EspaÃƒÂ±ol](README_es.md) Ã‚Â· [FranÃƒÂ§ais](README_fr.md) Ã‚Â· [Deutsch](README_de.md) Ã‚Â· [PortuguÃƒÂªs (Brasil)](README_pt-BR.md) Ã‚Â· [Bahasa Indonesia](README_id.md)</sub>
+<sub>[English](../../README.md) · [ไทย](README_th.md) · [简体中文](README_zh.md) · **繁體中文** · [日本語](README_ja.md) · [한국어](README_ko.md) · [Tiếng Việt](README_vi.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Português (Brasil)](README_pt-BR.md) · [Bahasa Indonesia](README_id.md)</sub>
 
 <br />
 
-<a href="#Ã¥Â¿Â«Ã©â‚¬Å¸Ã©â€“â€¹Ã¥Â§â€¹"><img alt="Ã¥Â¿Â«Ã©â‚¬Å¸Ã©â€“â€¹Ã¥Â§â€¹" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="https://github.com/Fukuiz/video-reverse-studio/issues"><img alt="Issues & Feedback" src="https://img.shields.io/badge/Issues%20%26%20Feedback-5865F2?style=for-the-badge&logo=github&logoColor=white" height="40"></a> <a href="https://x.com/intent/follow?screen_name=Fukuizzz"><img alt="Follow Fukuiz on X" src="https://img.shields.io/badge/Follow%20%40Fukuizzz%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
+<a href="#快速開始"><img alt="快速開始" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="https://github.com/Fukuiz/video-reverse-studio/issues"><img alt="Issues & Feedback" src="https://img.shields.io/badge/Issues%20%26%20Feedback-5865F2?style=for-the-badge&logo=github&logoColor=white" height="40"></a> <a href="https://x.com/intent/follow?screen_name=Fukuizzz"><img alt="Follow Fukuiz on X" src="https://img.shields.io/badge/Follow%20%40Fukuizzz%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
 
 <br /><br />
 
-<img src="../../docs/assets/readme/hero.jpg" alt="VRS Ã§â€šÂºÃ§Â·Â¨Ã§Â¨â€¹Ã¥Å Â©Ã¦â€°â€¹Ã¨Â§Â£Ã¦Å¾ÂÃ¥Â½Â±Ã§â€°â€¡Ã¤Â¸Â¦Ã§â€Å¸Ã¦Ë†ÂÃ¥Â°Å½Ã¦Â¼â€Ã¦ÂÂÃ§Â¤ÂºÃ¨Â©Å¾Ã¨Ë†â€¡Ã¥Ë†â€ Ã©ÂÂ¡" width="1000" />
+<img src="../../docs/assets/readme/hero.jpg" alt="VRS 為編程助手解析影片並生成導演提示詞與分鏡" width="1000" />
 
-<sub>VRS Ã¦Â­Â£Ã¥Å“Â¨Ã§â€šÂº AI Ã§Â·Â¨Ã§Â¨â€¹Ã¥Å Â©Ã¦â€°â€¹Ã©â‚¬â€ Ã¥Ââ€˜Ã¨Â§Â£Ã¦Å¾ÂÃ¥ÂÆ’Ã¨â‚¬Æ’Ã¥Â½Â±Ã§â€°â€¡ Ã¢â‚¬â€Ã¢â‚¬â€ Ã¤Â¸â‚¬Ã¦Â¬Â¡Ã§â€Â¢Ã¥â€¡ÂºÃ¥Ë†â€ Ã©ÂÂ¡Ã¦Å½Â¥Ã¨Â§Â¸Ã¨Â¡Â¨Ã£â‚¬ÂÃ¥Â½Â±Ã¨ÂªÂ¿Ã©Å½â€“Ã¥Â®Å¡Ã£â‚¬ÂÃ¥â€°ÂªÃ¨Â¼Â¯Ã§Â¯â‚¬Ã¥Â¥ÂÃ¨Ë†â€¡Ã¥Â°Å½Ã¦Â¼â€Ã¤ÂºÂ¤Ã¤Â»ËœÃ¤Â»Â¶Ã£â‚¬â€š</sub>
+<sub>VRS 正在為 AI 編程助手逆向解析參考影片 —— 一次產出分鏡接觸表、影調鎖定、剪輯節奏與導演交付件。</sub>
 
 </div>
 
-## VRS Ã¨Æ’Â½Ã¥ÂÅ¡Ã¤Â»â‚¬Ã©ÂºÂ¼
+## VRS 能做什麼
 
-Ã¥Å“Â¨Ã¥Â½Â±Ã§â€°â€¡Ã¤Â¸Â­Ã§Å“â€¹Ã¥Ë†Â°Ã¥â€“Å“Ã¦Â­Â¡Ã§Å¡â€žÃ©Ââ€¹Ã©ÂÂ¡Ã£â‚¬ÂÃ¥â€°ÂªÃ¨Â¼Â¯Ã§Â¯â‚¬Ã¥Â¥ÂÃ¦Ë†â€“Ã¥â€¦â€°Ã¥Â½Â±Ã¨Â³ÂªÃ¦â€žÅ¸Ã¯Â¼Å¸Ã¨Â®â€œÃ¤Â½Â Ã§Å¡â€ž AI Ã§Â·Â¨Ã§Â¨â€¹Ã¥Å Â©Ã¦â€°â€¹Ã¥â€˜Â¼Ã¥ÂÂ« **VRS (Video Reverse Studio)** Ã¥ÂÂ³Ã¥ÂÂ¯Ã¦Â·Â±Ã¥â€¦Â¥Ã¨Â§Â£Ã¦Å¾ÂÃ£â‚¬â€šÃ¥Â®Æ’Ã¥ÂÂªÃ©Å“â‚¬Ã¤Â¸â€¹Ã¨Â¼â€°Ã¤Â¸â‚¬Ã¦Â¬Â¡Ã¥Â½Â±Ã§â€°â€¡Ã¯Â¼Å’Ã¥Â°â€¡Ã¥Å½Â»Ã©â€¡ÂÃ¥Â¾Å’Ã§Å¡â€žÃ©â€”Å“Ã©ÂÂµÃ¥Â¹â‚¬Ã¥ÂË†Ã¦Ë†ÂÃ§â€šÂºÃ¥â€“Â®Ã¥Â¼ÂµÃ¦Å½Â¥Ã¨Â§Â¸Ã¨Â¡Â¨Ã¯Â¼Å’Ã¥Å¸Â·Ã¨Â¡Å’Ã§â€¢Â«Ã©ÂÂ¢Ã¥Ââ€“Ã¨Â­â€°Ã¯Â¼Å’Ã¤Â¸Â¦Ã¨Â½â€°Ã¥Å’â€“Ã§â€šÂºÃ¥ÂÂ¯Ã¥Å¸Â·Ã¨Â¡Å’Ã§Å¡â€žÃ¥Â°Å½Ã¦Â¼â€Ã§Â´Å¡Ã¦â€“Â¹Ã¦Â¡Ë†Ã£â‚¬â€š
+在影片中看到喜歡的運鏡、剪輯節奏或光影質感？讓你的 AI 編程助手呼叫 **VRS (Video Reverse Studio)** 即可深入解析。它只需下載一次影片，將去重後的關鍵幀合成為單張接觸表，執行畫面取證，並轉化為可執行的導演級方案。
 
-Ã¦â€Â¯Ã¦ÂÂ´ **Ã¥Â¯Â¦Ã¦â€¹ÂÃ£â‚¬ÂÃ¥Â»Â£Ã¥â€˜Å Ã£â‚¬ÂÃ§â€Â¢Ã¥â€œÂÃ¨Â©â€¢Ã¦Â¸Â¬Ã£â‚¬ÂÃ¥Â½Â±Ã¨Â¦â€“Ã§â€°â€¡Ã¦Â®ÂµÃ£â‚¬ÂAI Ã¥Â½Â±Ã§â€°â€¡Ã£â‚¬Â2D/3D Ã¥â€¹â€¢Ã§â€¢Â«Ã£â‚¬ÂÃ¥â€¹â€¢Ã¦â€¦â€¹Ã¥Å“â€“Ã¥Â½Â¢Ã¨Ë†â€¡Ã¨Å¾Â¢Ã¥Â¹â€¢Ã©Å’â€žÃ¥Â½Â±**Ã£â‚¬â€š
+支援 **實拍、廣告、產品評測、影視片段、AI 影片、2D/3D 動畫、動態圖形與螢幕錄影**。
 
-## Ã¥â€ºâ€ºÃ¥â‚¬â€¹Ã©Å¡Å½Ã¦Â®Âµ
+## 四個階段
 
 <p align="center">
-  <img src="../../docs/assets/readme/pipeline.jpg" alt="VRS Ã¥â€ºâ€ºÃ©Å¡Å½Ã¦Â®ÂµÃ¦ÂµÂÃ§Â¨â€¹Ã¯Â¼Å¡AcquireÃ£â‚¬ÂForensicsÃ£â‚¬ÂDirectÃ£â‚¬ÂQA" width="900" />
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="VRS 四階段流程：Acquire、Forensics、Direct、QA" width="900" />
 </p>
 
-1. **AcquireÃ¯Â¼Ë†Ã¦Å½Â¡Ã©â€ºâ€ Ã¯Â¼â€°Ã¯Â¼Å¡** Ã¤Â½Â¿Ã§â€Â¨ `yt-dlp` Ã¤Â¸â‚¬Ã¦Â¬Â¡Ã¤Â¸â€¹Ã¨Â¼â€°Ã§Â¶Â²Ã¥Ââ‚¬Ã¦Ë†â€“Ã¨Â®â‚¬Ã¥Ââ€“Ã¦Å“Â¬Ã¦Â©Å¸Ã¦Âªâ€Ã¦Â¡Ë†Ã¯Â¼Å’Ã¥Å½Â»Ã©â€¡ÂÃ©â€”Å“Ã©ÂÂµÃ¥Â¹â‚¬Ã¥Â¾Å’Ã§â€Å¸Ã¦Ë†ÂÃ¥â€“Â®Ã¥Â¼Âµ `survey_sheet.jpg`Ã¯Â¼Ë†Ã¦Â¯ÂÃ¦Â Â¼Ã¦â„¢â€šÃ©â€“â€œÃ¦Ë†Â³Ã¨Â¨ËœÃ¦â€“Â¼ `survey.json`Ã¯Â¼â€°Ã£â‚¬â€š
-2. **ForensicsÃ¯Â¼Ë†Ã¥Ââ€“Ã¨Â­â€°Ã¯Â¼â€°Ã¯Â¼Å¡** Ã¥Â°â€¡Ã¥Â½Â±Ã§â€°â€¡Ã¤ÂºÂ¤Ã§ÂµÂ¦ `rea-video decompose`Ã¯Â¼Ë†Ã¥Å Â Ã¤Â¸Å  `--no-packaging` Ã¥ÂÂ¯Ã§â€¢Â¥Ã©ÂÅ½Ã¥Â­â€”Ã¥Â¹â€¢Ã¨Ë†â€¡Ã¨Â²Â¼Ã§Â´â„¢Ã¯Â¼â€°Ã¯Â¼Å’Ã¥Æ’â€¦Ã¨Â®â‚¬Ã¥Ââ€“ `VIDEO.md`Ã£â‚¬Â`video/look.md` Ã¨Ë†â€¡ `video/rhythm.md` Ã¤Â¸Â¦Ã¥Â®Å’Ã¦Ë†ÂÃ¨Â¦â€“Ã¨Â¦ÂºÃ¨Â¤â€¡Ã¦Â Â¸Ã£â‚¬â€š
-3. **DirectÃ¯Â¼Ë†Ã¥Å¸Â·Ã¥Â°Å½Ã¯Â¼â€°Ã¯Â¼Å¡** Ã§ÂµÂÃ¥ÂË† `references/shot-grammar.md`Ã¯Â¼Å’Ã¤Â¾ÂÃ¦â€°â‚¬Ã©ÂÂ¸Ã¦Â¨Â¡Ã¥Â¼ÂÃ¨Â¼Â¸Ã¥â€¡ÂºÃ¥Â°Å½Ã¦Â¼â€Ã§Â´Å¡Ã¦â€“Â¹Ã¦Â¡Ë†Ã£â‚¬â€š
-4. **QAÃ¯Â¼Ë†Ã¥â€œÂÃ§Â®Â¡Ã¯Â¼â€°Ã¯Â¼Å¡** Ã¤Â½Â¿Ã§â€Â¨ Playwright Ã¦â€œÂ·Ã¥Ââ€“Ã©Â ÂÃ¨Â¦Â½Ã§â€¢Â«Ã©ÂÂ¢Ã¯Â¼Å’Ã©â€“â€¹Ã§â„¢Â¼Ã¤Â¼ÂºÃ¦Å“ÂÃ¥â„¢Â¨Ã©â‚¬ÂÃ©ÂÅ½ `scripts/with_server.py` Ã§Â®Â¡Ã§Ââ€ Ã£â‚¬â€š
+1. **Acquire（採集）：** 使用 `yt-dlp` 一次下載網址或讀取本機檔案，去重關鍵幀後生成單張 `survey_sheet.jpg`（每格時間戳記於 `survey.json`）。
+2. **Forensics（取證）：** 將影片交給 `rea-video decompose`（加上 `--no-packaging` 可略過字幕與貼紙），僅讀取 `VIDEO.md`、`video/look.md` 與 `video/rhythm.md` 並完成視覺複核。
+3. **Direct（執導）：** 結合 `references/shot-grammar.md`，依所選模式輸出導演級方案。
+4. **QA（品管）：** 使用 Playwright 擷取預覽畫面，開發伺服器透過 `scripts/with_server.py` 管理。
 
-## Ã¤ÂºÂ¤Ã¤Â»ËœÃ¦Â¨Â¡Ã¥Â¼Â
+## 交付模式
 
-| Ã¦Â¨Â¡Ã¥Â¼Â | Ã§â€Â¢Ã¥â€¡ÂºÃ¥â€¦Â§Ã¥Â®Â¹ | Ã©ÂÂ©Ã§â€Â¨Ã¦Æ’â€¦Ã¥Â¢Æ’ |
+| 模式 | 產出內容 | 適用情境 |
 |---|---|---|
-| `prompt` | AI Ã¥Â½Â±Ã§â€°â€¡Ã¦ÂÂÃ§Â¤ÂºÃ¨Â©Å¾Ã¥Å’â€¦ | Ã©ÂÂ©Ã§â€Â¨Ã¦â€“Â¼ VeoÃ£â‚¬ÂSoraÃ£â‚¬ÂKlingÃ£â‚¬ÂRunwayÃ£â‚¬ÂSeedanceÃ£â‚¬ÂHailuoÃ£â‚¬ÂMiniMax |
-| `shoot` | Ã¥Â¯Â¦Ã¦â€¹ÂÃ¥Ë†â€ Ã©ÂÂ¡Ã¨Ë†â€¡Ã§â€¡Ë†Ã¥â€¦â€°Ã¨â€”ÂÃ¥Å“â€“ | Ã¦Â©Å¸Ã¤Â½ÂÃ£â‚¬ÂÃ©ÂÂ¡Ã©Â Â­Ã§â€žÂ¦Ã¦Â®ÂµÃ£â‚¬ÂÃ¤Â¸Â»/Ã¨Â¼â€/Ã¨Â¼ÂªÃ¥Â»â€œÃ¥â€¦â€°Ã©â€¦ÂÃ§Â½Â®Ã£â‚¬ÂÃ¨ÂªÂ¿Ã¨â€°Â²Ã£â‚¬ÂÃ¥â€°ÂªÃ¨Â¼Â¯Ã§Â¯â‚¬Ã¥Â¥ÂÃ£â‚¬ÂÃ©Ââ€œÃ¥â€¦Â· |
-| `code` | Remotion / Three.js / HyperFrames Ã¨Â¦ÂÃ¦Â Â¼ | Ã¤Â»Â¥Ã§Â¨â€¹Ã¥Â¼ÂÃ§Â¢Â¼Ã¥Â»ÂºÃ¦Â§â€¹Ã¥â€¹â€¢Ã¦â€¦â€¹/3D Ã¥Â Â´Ã¦â„¢Â¯Ã¤Â¸Â¦Ã§â€Â¨ Playwright Ã©Â©â€”Ã¨Â­â€°Ã©Â ÂÃ¨Â¦Â½ |
-| `clone` | Ã©Â¢Â¨Ã¦Â Â¼Ã©â€¦ÂÃ¦â€“Â¹ | Ã¥â€¦Â¨Ã¦â€“Â°Ã¥Å½Å¸Ã¥â€°ÂµÃ¥â€¦Â§Ã¥Â®Â¹Ã©â€¡ÂÃ§ÂÂ¾Ã§â€ºÂ¸Ã¥ÂÅ’Ã§ÂµÂÃ¦Â§â€¹Ã£â‚¬ÂÃ¥Â½Â±Ã¨ÂªÂ¿Ã£â‚¬ÂÃ§Â¯â‚¬Ã¥Â¥ÂÃ¨Ë†â€¡Ã§â€“Å Ã¥Å Â Ã¥Å“â€“Ã¥Â½Â¢Ã§Â³Â»Ã§ÂµÂ± |
+| `prompt` | AI 影片提示詞包 | 適用於 Veo、Sora、Kling、Runway、Seedance、Hailuo、MiniMax |
+| `shoot` | 實拍分鏡與燈光藍圖 | 機位、鏡頭焦段、主/輔/輪廓光配置、調色、剪輯節奏、道具 |
+| `code` | Remotion / Three.js / HyperFrames 規格 | 以程式碼建構動態/3D 場景並用 Playwright 驗證預覽 |
+| `clone` | 風格配方 | 全新原創內容重現相同結構、影調、節奏與疊加圖形系統 |
 
-> **Ã¥Å½Å¸Ã¥â€°ÂµÃ¥Å½Å¸Ã¥â€°â€¡Ã¯Â¼Å¡** `clone` Ã¦Â¨Â¡Ã¥Â¼ÂÃ¥ÂÅ Ã¤Â¾â€ Ã¨â€¡ÂªÃ©ÂÅ¾Ã¨â€¡ÂªÃ¦Å“â€°Ã¥Â½Â±Ã§â€°â€¡Ã§Å¡â€žÃ¦ÂÂÃ§Â¤ÂºÃ¨Â©Å¾Ã¯Â¼Å’Ã¥Æ’â€¦Ã¥Â°â€¡Ã¦Å â‚¬Ã¦Â³â€¢Ã£â‚¬ÂÃ¥â€¦â€°Ã¥Â½Â±Ã¨Ë†â€¡Ã§Â¯â‚¬Ã¥Â¥ÂÃ¥Â¥â€”Ã§â€Â¨Ã¦â€“Â¼**Ã¥â€¦Â¨Ã¦â€“Â°Ã¤Â¸Â»Ã©Â«â€Ã£â‚¬ÂÃ¥Â°ÂÃ§â„¢Â½Ã£â‚¬ÂÃ¦Â¨â„¢Ã¨ÂªÅ’Ã¨Ë†â€¡Ã©â€¦ÂÃ¦Â¨â€š**Ã¯Â¼Å’Ã§Âµâ€¢Ã¤Â¸ÂÃ¨Â¤â€¡Ã¨Â£Â½Ã¥Å½Å¸Ã§â€°â€¡Ã¨Â§â€™Ã¨â€°Â²Ã£â‚¬ÂÃ¥â€¢â€ Ã¦Â¨â„¢Ã¦Ë†â€“Ã©Å¸Â³Ã¨Â¨Å Ã£â‚¬â€š
+> **原創原則：** `clone` 模式及來自非自有影片的提示詞，僅將技法、光影與節奏套用於**全新主體、對白、標誌與配樂**，絕不複製原片角色、商標或音訊。
 
-## Ã¦Â¡Ë†Ã¤Â¾â€¹Ã¥Â±â€¢Ã§Â¤Âº
+## 案例展示
 
-### Ã¥Â»Â£Ã¥â€˜Å Ã§â€°â€¡ Ã¢â€ â€™ Ã¥Â¯Â¦Ã¦â€¹ÂÃ¥Ë†â€ Ã©ÂÂ¡Ã¨Ë†â€¡Ã§â€¡Ë†Ã¥â€¦â€°Ã¨â€”ÂÃ¥Å“â€“Ã¯Â¼Ë†`--mode shoot`Ã¯Â¼â€°
+### 廣告片 → 實拍分鏡與燈光藍圖（`--mode shoot`）
 
-<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS Ã¥Â°â€¡Ã¥Â»Â£Ã¥â€˜Å Ã§â€°â€¡Ã¨Â§Â£Ã¦Å¾ÂÃ§â€šÂºÃ¤Â¸â€°Ã©Â»Å¾Ã¥Â¸Æ’Ã¥â€¦â€°Ã¥Å“â€“Ã£â‚¬Â35mm Ã¦Â©Å¸Ã¤Â½ÂÃ¨Ë†â€¡Ã¨ÂªÂ¿Ã¨â€°Â²Ã§â€ºÂ¤" width="850" />
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS 將廣告片解析為三點布光圖、35mm 機位與調色盤" width="850" />
 
-### Ã¥â€¹â€¢Ã¦â€¦â€¹Ã¥Â»Â£Ã¥â€˜Å  Ã¢â€ â€™ Remotion / Three.js Ã¨Â¦ÂÃ¦Â Â¼ + Playwright QAÃ¯Â¼Ë†`--mode code`Ã¯Â¼â€°
+### 動態廣告 → Remotion / Three.js 規格 + Playwright QA（`--mode code`）
 
-<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS Ã¥Â°â€¡Ã¥â€¹â€¢Ã¦â€¦â€¹Ã¥Å“â€“Ã¥Â½Â¢Ã¨Â½â€°Ã§â€šÂº Remotion Ã§Â¨â€¹Ã¥Â¼ÂÃ§Â¢Â¼Ã¤Â¸Â¦Ã¥Â®Å’Ã¦Ë†Â Playwright QA Ã©â€”Å“Ã©ÂÂµÃ¥Â¹â‚¬Ã©Â©â€”Ã¨Â­â€°" width="850" />
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS 將動態圖形轉為 Remotion 程式碼並完成 Playwright QA 關鍵幀驗證" width="850" />
 
-## Ã¥Â¿Â«Ã©â‚¬Å¸Ã©â€“â€¹Ã¥Â§â€¹
+## 快速開始
 
-### Ã¥â€¦Ë†Ã¦Â±ÂºÃ¦Â¢ÂÃ¤Â»Â¶
+### 先決條件
 
-- **Python 3.12**Ã¯Â¼Ë†Ã¨Ë†â€¡ `rea-video` Ã¥Ââ€Ã¥ÂÅ’Ã¦â€Â¯Ã¦ÂÂ´Ã§Å¡â€žÃ§â€°Ë†Ã¦Å“Â¬Ã¯Â¼â€°
-- **ffmpeg** Ã¨Ë†â€¡ **ffprobe**
+- **Python 3.12**（與 `rea-video` 協同支援的版本）
+- **ffmpeg** 與 **ffprobe**
 
-**macOS / LinuxÃ¯Â¼Å¡**
+**macOS / Linux：**
 
 ```bash
 bash scripts/setup.sh
-bash scripts/setup.sh --install          # Ã¨â€¹Â¥Ã§Â¼ÂºÃ¥Â°â€˜ yt-dlp Ã¥â€°â€¡Ã¥Â®â€°Ã¨Â£Â
-bash scripts/setup.sh --with-rea         # Ã¥Â¾Å¾ GitHub Ã¥Â®â€°Ã¨Â£Â rea-video
-bash scripts/setup.sh --with-playwright  # Ã¥Â®â€°Ã¨Â£Â Playwright Ã¨Ë†â€¡ Chromium
+bash scripts/setup.sh --install          # 若缺少 yt-dlp 則安裝
+bash scripts/setup.sh --with-rea         # 從 GitHub 安裝 rea-video
+bash scripts/setup.sh --with-playwright  # 安裝 Playwright 與 Chromium
 ```
 
-**Windows (PowerShell)Ã¯Â¼Å¡**
+**Windows (PowerShell)：**
 
 ```powershell
 .\scripts\setup.ps1
-.\scripts\setup.ps1 --install          # Ã¨â€¹Â¥Ã§Â¼ÂºÃ¥Â°â€˜ yt-dlp Ã¥â€°â€¡Ã¥Â®â€°Ã¨Â£Â
-.\scripts\setup.ps1 --with-rea         # Ã¥Â¾Å¾ GitHub Ã¥Â®â€°Ã¨Â£Â rea-video
-.\scripts\setup.ps1 --with-playwright  # Ã¥Â®â€°Ã¨Â£Â Playwright Ã¨Ë†â€¡ Chromium
+.\scripts\setup.ps1 --install          # 若缺少 yt-dlp 則安裝
+.\scripts\setup.ps1 --with-rea         # 從 GitHub 安裝 rea-video
+.\scripts\setup.ps1 --with-playwright  # 安裝 Playwright 與 Chromium
 ```
 
-### Ã§â€šÂº AI Ã§Â·Â¨Ã§Â¨â€¹Ã¥Å Â©Ã¦â€°â€¹Ã¥Â®â€°Ã¨Â£Â
+### 為 AI 編程助手安裝
 
-Ã¥Â°â€¡Ã¥â€žÂ²Ã¥Â­ËœÃ¥ÂºÂ«Ã¨Â¤â€¡Ã¨Â£Â½Ã¥Ë†Â°Ã¥Â°ÂÃ¦â€¡â€°Ã¥Å Â©Ã¦â€°â€¹Ã§Å¡â€žÃ¦Å â‚¬Ã¨Æ’Â½Ã§â€ºÂ®Ã©Å’â€žÃ¯Â¼Å¡
+將儲存庫複製到對應助手的技能目錄：
 
-- **AntigravityÃ¯Â¼Å¡** `~/.gemini/config/skills/video-reverse-studio` *Ã¯Â¼Ë†Ã¦Ë†â€“Ã¥Â°Ë†Ã¦Â¡Ë† `.agents/skills/video-reverse-studio`Ã¯Â¼â€°*
-- **CodexÃ¯Â¼Å¡** `~/.codex/skills/video-reverse-studio` *Ã¯Â¼Ë†Ã¦Ë†â€“ `.agents/skills/video-reverse-studio`Ã¯Â¼â€°*
-- **Claude CodeÃ¯Â¼Å¡** `~/.claude/skills/video-reverse-studio`
-- **CursorÃ¯Â¼Å¡** `~/.cursor/skills/video-reverse-studio` *Ã¯Â¼Ë†Ã¦Ë†â€“Ã¥Â°Ë†Ã¦Â¡Ë† `.cursor/skills/video-reverse-studio`Ã¯Â¼â€°*
+- **Antigravity：** `~/.gemini/config/skills/video-reverse-studio` *（或專案 `.agents/skills/video-reverse-studio`）*
+- **Codex：** `~/.codex/skills/video-reverse-studio` *（或 `.agents/skills/video-reverse-studio`）*
+- **Claude Code：** `~/.claude/skills/video-reverse-studio`
+- **Cursor：** `~/.cursor/skills/video-reverse-studio` *（或專案 `.cursor/skills/video-reverse-studio`）*
 
 ```bash
 git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.gemini/config/skills/video-reverse-studio
 ```
 
-## Ã¤Â½Â¿Ã§â€Â¨Ã§Â¯â€žÃ¤Â¾â€¹
+## 使用範例
 
 ```bash
 python3 scripts/vrs.py run "https://example.com/clip.mp4" -o out/job --mode prompt --no-packaging
 python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job/qa
 ```
 
-Ã©â€“â€¹Ã¥â€¢Å¸ `survey_sheet.jpg` Ã¥ÂÂ³Ã¥ÂÂ¯Ã¤Â¸â‚¬Ã¨Â¦Â½Ã¥â€¦Â¨Ã§â€°â€¡Ã¯Â¼Å’Ã¦Â¯ÂÃ¦Â Â¼Ã¦â„¢â€šÃ©â€“â€œÃ¤Â½ÂÃ¦â€“Â¼ `survey.json`Ã£â‚¬â€š
+開啟 `survey_sheet.jpg` 即可一覽全片，每格時間位於 `survey.json`。
 
-## Ã¦Å½Ë†Ã¦Â¬Å Ã¨Ë†â€¡Ã¨â€¡Â´Ã¨Â¬Â
+## 授權與致謝
 
-Ã¤Â½Å“Ã¨â‚¬â€¦Ã¯Â¼Å¡**Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz))
+作者：**Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz))
 
-Ã¦Å½Â¡Ã§â€Â¨ **Apache-2.0** Ã¦Å½Ë†Ã¦Â¬Å Ã¯Â¼Å’Ã¥Â®Å’Ã¦â€¢Â´Ã¦Â­Â¸Ã¥Â±Â¬Ã¨ÂªÂªÃ¦ËœÅ½Ã¨Â¦â€¹ [NOTICE](../../NOTICE) Ã¨Ë†â€¡ [`THIRD_PARTY_LICENSES/`](../../THIRD_PARTY_LICENSES)Ã£â‚¬â€šÃ©ÂÂ¡Ã©Â Â­Ã¨ÂªÅ¾Ã¦Â³â€¢Ã¨â€¡Â´Ã¨Â¬Â Adrian Punk (`@AdrianPunk115`)Ã£â‚¬â€š
+採用 **Apache-2.0** 授權，完整歸屬說明見 [NOTICE](../../NOTICE) 與 [`THIRD_PARTY_LICENSES/`](../../THIRD_PARTY_LICENSES)。鏡頭語法致謝 Adrian Punk (`@AdrianPunk115`)。

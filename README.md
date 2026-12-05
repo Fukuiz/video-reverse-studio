@@ -11,14 +11,14 @@
 **Reverse any video in one pass. Ship director-level deliverables.**
 
 One skill for live action, ads, product reviews, film clips, AI video, 2D/3D animation,<br />
-motion graphics, and screen recordings â€” downloaded once, analyzed in four stages.
+motion graphics, and screen recordings — downloaded once, analyzed in four stages.
 
 [![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
 [![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Agents](https://img.shields.io/badge/agents-Antigravity%20%7C%20Codex%20%7C%20Claude%20Code%20%7C%20Cursor-1f2937?style=flat-square)](#install-for-ai-coding-agents)
 
-<sub>**English** Â· [à¹„à¸—à¸¢](docs/readme/README_th.md) Â· [ç®€ä½“ä¸­æ–‡](docs/readme/README_zh.md) Â· [ç¹é«”ä¸­æ–‡](docs/readme/README_zh-TW.md) Â· [æ—¥æœ¬èªž](docs/readme/README_ja.md) Â· [í•œêµ­ì–´](docs/readme/README_ko.md) Â· [Tiáº¿ng Viá»‡t](docs/readme/README_vi.md) Â· [EspaÃ±ol](docs/readme/README_es.md) Â· [FranÃ§ais](docs/readme/README_fr.md) Â· [Deutsch](docs/readme/README_de.md) Â· [PortuguÃªs (Brasil)](docs/readme/README_pt-BR.md) Â· [Bahasa Indonesia](docs/readme/README_id.md)</sub>
+<sub>**English** · [ไทย](docs/readme/README_th.md) · [简体中文](docs/readme/README_zh.md) · [繁體中文](docs/readme/README_zh-TW.md) · [日本語](docs/readme/README_ja.md) · [한국어](docs/readme/README_ko.md) · [Tiếng Việt](docs/readme/README_vi.md) · [Español](docs/readme/README_es.md) · [Français](docs/readme/README_fr.md) · [Deutsch](docs/readme/README_de.md) · [Português (Brasil)](docs/readme/README_pt-BR.md) · [Bahasa Indonesia](docs/readme/README_id.md)</sub>
 
 <br />
 
@@ -28,7 +28,7 @@ motion graphics, and screen recordings â€” downloaded once, analyzed in fou
 
 <img src="docs/assets/readme/hero.jpg" alt="Your coding agent asks VRS to reverse a clip into a director prompt pack. VRS extracts keyframes, look lock, and cut rhythm in one pass, and prepares Playwright QA." width="1000" />
 
-<sub>VRS reversing a reference clip for an AI coding agent â€” contact sheet, look lock, cut rhythm, and director deliverables in one pass.</sub>
+<sub>VRS reversing a reference clip for an AI coding agent — contact sheet, look lock, cut rhythm, and director deliverables in one pass.</sub>
 
 </div>
 
@@ -58,19 +58,19 @@ It covers **live action, ads, product reviews, film clips, AI video, 2D/3D anima
 | `code` | Remotion / Three.js / HyperFrames Spec | Building motion/3D scenes in code and verifying previews with Playwright |
 | `clone` | Style Formula | A brand-new video with original content matching the structure, grade, rhythm, and overlay system |
 
-> **Originality rule:** `clone` modeâ€”and prompts derived from clips you do not ownâ€”carry craft, lighting, and pacing onto **new subjects, dialogue, logos, and music**. Never copy protected characters, branding, or audio.
+> **Originality rule:** `clone` mode—and prompts derived from clips you do not own—carry craft, lighting, and pacing onto **new subjects, dialogue, logos, and music**. Never copy protected characters, branding, or audio.
 
 ## Showcases
 
 Each workflow starts from a single reference clip and one instruction to your coding agent.
 
-### Commercial â†’ Live-action shooting blueprint (`--mode shoot`)
+### Commercial → Live-action shooting blueprint (`--mode shoot`)
 
 <img src="docs/assets/readme/showcase-shoot.jpg" alt="Your coding agent asks VRS to reverse a commercial into a live-action shooting blueprint. VRS generates a top-down 3-point lighting plot (3200K key, cool fill, rim, 35mm dolly), lens spec, cut rhythm, and color palette." width="850" />
 
 <sub>Turn any reference clip into set-ready camera blocking, a 3-point lighting plot, lens choice, cut rhythm, and grade lock.</sub>
 
-### Motion ad â†’ Remotion / Three.js spec + Playwright QA (`--mode code`)
+### Motion ad → Remotion / Three.js spec + Playwright QA (`--mode code`)
 
 <img src="docs/assets/readme/showcase-code-qa.jpg" alt="Your coding agent asks VRS to turn a motion ad into a Remotion spec and verify the preview. VRS generates motion code and runs Playwright QA across keyframes t=0.0s, 1.5s, and 3.0s with all frames passing." width="850" />
 
@@ -153,24 +153,24 @@ Open `survey_sheet.jpg` once to inspect the entire clip. Exact cell timestamps a
 
 ```text
 video-reverse-studio/
-â”œâ”€â”€ SKILL.md                    agent instructions (< 150 lines)
-â”œâ”€â”€ README.md                   overview, showcases, and quick start
-â”œâ”€â”€ scripts/
-â”‚   â”œâ”€â”€ vrs.py                  pipeline CLI (acquire, forensics, direct, qa, run)
-â”‚   â”œâ”€â”€ with_server.py          dev-server lifecycle wrapper for Playwright QA
-â”‚   â”œâ”€â”€ setup.sh                macOS / Linux setup
-â”‚   â””â”€â”€ setup.ps1               Windows PowerShell setup
-â”œâ”€â”€ references/                 loaded on demand per stage
-â”‚   â”œâ”€â”€ shot-grammar.md         camera, lens, lighting, rhythm, screen direction
-â”‚   â”œâ”€â”€ look-checklist.md       visual review checklist for rea-video
-â”‚   â”œâ”€â”€ qa-patterns.md          Playwright preview QA patterns
-â”‚   â””â”€â”€ output-modes.md         deliverable templates (prompt, shoot, code, clone)
-â”œâ”€â”€ docs/
-â”‚   â”œâ”€â”€ assets/                 logo, pipeline diagram, and showcases for README
-â”‚   â””â”€â”€ readme/                 11 translated READMEs
-â”œâ”€â”€ THIRD_PARTY_LICENSES/       preserved upstream license texts
-â”œâ”€â”€ NOTICE                      file-by-file attributions and changes
-â””â”€â”€ LICENSE                     Apache-2.0
+├── SKILL.md                    agent instructions (< 150 lines)
+├── README.md                   overview, showcases, and quick start
+├── scripts/
+│   ├── vrs.py                  pipeline CLI (acquire, forensics, direct, qa, run)
+│   ├── with_server.py          dev-server lifecycle wrapper for Playwright QA
+│   ├── setup.sh                macOS / Linux setup
+│   └── setup.ps1               Windows PowerShell setup
+├── references/                 loaded on demand per stage
+│   ├── shot-grammar.md         camera, lens, lighting, rhythm, screen direction
+│   ├── look-checklist.md       visual review checklist for rea-video
+│   ├── qa-patterns.md          Playwright preview QA patterns
+│   └── output-modes.md         deliverable templates (prompt, shoot, code, clone)
+├── docs/
+│   ├── assets/                 logo, pipeline diagram, and showcases for README
+│   └── readme/                 11 translated READMEs
+├── THIRD_PARTY_LICENSES/       preserved upstream license texts
+├── NOTICE                      file-by-file attributions and changes
+└── LICENSE                     Apache-2.0
 ```
 
 `SKILL.md` is the concise agent instruction file (under 150 lines). Detailed references in `references/` are loaded only at the stage where they are needed.
@@ -200,4 +200,4 @@ Licensed under **Apache-2.0** to cleanly combine MIT and Apache-2.0 upstream com
 
 Shot-grammar credit to Adrian Punk (`@AdrianPunk115`) is recorded in [NOTICE](NOTICE) and [`references/shot-grammar.md`](references/shot-grammar.md).
 
-> Do not commit reference videos, YouTube frame grabs, `.env` files, or cookie jars â€” `.gitignore` is configured to block them.
+> Do not commit reference videos, YouTube frame grabs, `.env` files, or cookie jars — `.gitignore` is configured to block them.
