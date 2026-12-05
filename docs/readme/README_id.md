@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/vrs-logo-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="../../docs/assets/vrs-logo-light.png">
-  <img src="../../docs/assets/vrs-logo-light.png" alt="VRS: Video Reverse Studio logo" width="340">
+  <source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/vrs-mark-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="../../docs/assets/vrs-mark-light.png">
+  <img src="../../docs/assets/vrs-mark-light.png" alt="VRS: Video Reverse Studio logo" width="340">
 </picture>
 
 # VRS: Video Reverse Studio
@@ -11,13 +11,13 @@
 **Bedah video apa pun dalam sekali jalan. Hasilkan deliverable sekelas sutradara.**
 
 Satu skill untuk live action, iklan, ulasan produk, klip film, video AI, animasi 2D/3D,<br />
-motion graphics, dan rekaman layar â€” cukup unduh sekali, dianalisis dalam empat tahap.
+motion graphics, dan rekaman layar Ã¢â‚¬â€ cukup unduh sekali, dianalisis dalam empat tahap.
 
 [![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
 [![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](../../LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
-<sub>[English](../../README.md) Â· [à¹„à¸—à¸¢](README_th.md) Â· [ç®€ä½“ä¸­æ–‡](README_zh.md) Â· [ç¹é«”ä¸­æ–‡](README_zh-TW.md) Â· [æ—¥æœ¬èªž](README_ja.md) Â· [í•œêµ­ì–´](README_ko.md) Â· [Tiáº¿ng Viá»‡t](README_vi.md) Â· [EspaÃ±ol](README_es.md) Â· [FranÃ§ais](README_fr.md) Â· [Deutsch](README_de.md) Â· [PortuguÃªs (Brasil)](README_pt-BR.md) Â· **Bahasa Indonesia**</sub>
+<sub>[English](../../README.md) Ã‚Â· [Ã Â¹â€žÃ Â¸â€”Ã Â¸Â¢](README_th.md) Ã‚Â· [Ã§Â®â‚¬Ã¤Â½â€œÃ¤Â¸Â­Ã¦â€“â€¡](README_zh.md) Ã‚Â· [Ã§Â¹ÂÃ©Â«â€Ã¤Â¸Â­Ã¦â€“â€¡](README_zh-TW.md) Ã‚Â· [Ã¦â€”Â¥Ã¦Å“Â¬Ã¨ÂªÅ¾](README_ja.md) Ã‚Â· [Ã­â€¢Å“ÃªÂµÂ­Ã¬â€“Â´](README_ko.md) Ã‚Â· [TiÃ¡ÂºÂ¿ng ViÃ¡Â»â€¡t](README_vi.md) Ã‚Â· [EspaÃƒÂ±ol](README_es.md) Ã‚Â· [FranÃƒÂ§ais](README_fr.md) Ã‚Â· [Deutsch](README_de.md) Ã‚Â· [PortuguÃƒÂªs (Brasil)](README_pt-BR.md) Ã‚Â· **Bahasa Indonesia**</sub>
 
 <br />
 
@@ -27,7 +27,7 @@ motion graphics, dan rekaman layar â€” cukup unduh sekali, dianalisis dalam
 
 <img src="../../docs/assets/readme/hero.jpg" alt="VRS menganalisis video referensi untuk coding agent" width="1000" />
 
-<sub>VRS menganalisis klip referensi untuk AI coding agent â€” contact sheet, look lock, ritme potongan, dan deliverable sutradara dalam sekali jalan.</sub>
+<sub>VRS menganalisis klip referensi untuk AI coding agent Ã¢â‚¬â€ contact sheet, look lock, ritme potongan, dan deliverable sutradara dalam sekali jalan.</sub>
 
 </div>
 
@@ -53,11 +53,11 @@ motion graphics, dan rekaman layar â€” cukup unduh sekali, dianalisis dalam
 
 ## Contoh Visual
 
-### Iklan â†’ Cetak biru syuting & tata cahaya (`--mode shoot`)
+### Iklan Ã¢â€ â€™ Cetak biru syuting & tata cahaya (`--mode shoot`)
 
 <img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS menghasilkan diagram tata cahaya 3 titik dan spesifikasi kamera" width="850" />
 
-### Motion ad â†’ Spesifikasi Remotion / Three.js + Playwright QA (`--mode code`)
+### Motion ad Ã¢â€ â€™ Spesifikasi Remotion / Three.js + Playwright QA (`--mode code`)
 
 <img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS menghasilkan kode Remotion dan memverifikasi pratinjau dengan Playwright QA" width="850" />
 
@@ -73,4 +73,4 @@ bash scripts/setup.sh --with-rea --with-playwright
 .\scripts\setup.ps1 --with-rea --with-playwright
 ```
 
-Pembuat: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz)) Â· Lisensi **Apache-2.0** Â· Lihat [NOTICE](../../NOTICE).
+Pembuat: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz)) Ã‚Â· Lisensi **Apache-2.0** Ã‚Â· Lihat [NOTICE](../../NOTICE).

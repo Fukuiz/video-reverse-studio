@@ -1,118 +1,118 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/vrs-logo-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="../../docs/assets/vrs-logo-light.png">
-  <img src="../../docs/assets/vrs-logo-light.png" alt="VRS: Video Reverse Studio logo" width="340">
+  <source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/vrs-mark-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="../../docs/assets/vrs-mark-light.png">
+  <img src="../../docs/assets/vrs-mark-light.png" alt="VRS: Video Reverse Studio logo" width="340">
 </picture>
 
 # VRS: Video Reverse Studio
 
-**แกะวิดีโอทุกประเภทในรอบเดียว ส่งมอบงานระดับผู้กำกับ**
+**à¹à¸à¸°à¸§à¸´à¸”à¸µà¹‚à¸­à¸—à¸¸à¸à¸›à¸£à¸°à¹€à¸ à¸—à¹ƒà¸™à¸£à¸­à¸šà¹€à¸”à¸µà¸¢à¸§ à¸ªà¹ˆà¸‡à¸¡à¸­à¸šà¸‡à¸²à¸™à¸£à¸°à¸”à¸±à¸šà¸œà¸¹à¹‰à¸à¸³à¸à¸±à¸š**
 
-Skill เดียวสำหรับภาพถ่ายจริง โฆษณา รีวิวสินค้า คลิปภาพยนตร์ AI Video แอนิเมชัน 2D/3D<br />
-Motion Graphics และวิดีโออัดหน้าจอ — ดาวน์โหลดครั้งเดียว วิเคราะห์ครบ 4 ขั้นตอน
+Skill à¹€à¸”à¸µà¸¢à¸§à¸ªà¸³à¸«à¸£à¸±à¸šà¸ à¸²à¸žà¸–à¹ˆà¸²à¸¢à¸ˆà¸£à¸´à¸‡ à¹‚à¸†à¸©à¸“à¸² à¸£à¸µà¸§à¸´à¸§à¸ªà¸´à¸™à¸„à¹‰à¸² à¸„à¸¥à¸´à¸›à¸ à¸²à¸žà¸¢à¸™à¸•à¸£à¹Œ AI Video à¹à¸­à¸™à¸´à¹€à¸¡à¸Šà¸±à¸™ 2D/3D<br />
+Motion Graphics à¹à¸¥à¸°à¸§à¸´à¸”à¸µà¹‚à¸­à¸­à¸±à¸”à¸«à¸™à¹‰à¸²à¸ˆà¸­ â€” à¸”à¸²à¸§à¸™à¹Œà¹‚à¸«à¸¥à¸”à¸„à¸£à¸±à¹‰à¸‡à¹€à¸”à¸µà¸¢à¸§ à¸§à¸´à¹€à¸„à¸£à¸²à¸°à¸«à¹Œà¸„à¸£à¸š 4 à¸‚à¸±à¹‰à¸™à¸•à¸­à¸™
 
 [![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
 [![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](../../LICENSE)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Agents](https://img.shields.io/badge/agents-Antigravity%20%7C%20Codex%20%7C%20Claude%20Code%20%7C%20Cursor-1f2937?style=flat-square)](#ติดตั้งสำหรับ-ai-coding-agents)
+[![Agents](https://img.shields.io/badge/agents-Antigravity%20%7C%20Codex%20%7C%20Claude%20Code%20%7C%20Cursor-1f2937?style=flat-square)](#à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡à¸ªà¸³à¸«à¸£à¸±à¸š-ai-coding-agents)
 
-<sub>[English](../../README.md) · **ไทย** · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Tiếng Việt](README_vi.md) · [Español](README_es.md) · [Français](README_fr.md) · [Deutsch](README_de.md) · [Português (Brasil)](README_pt-BR.md) · [Bahasa Indonesia](README_id.md)</sub>
+<sub>[English](../../README.md) Â· **à¹„à¸—à¸¢** Â· [ç®€ä½“ä¸­æ–‡](README_zh.md) Â· [ç¹é«”ä¸­æ–‡](README_zh-TW.md) Â· [æ—¥æœ¬èªž](README_ja.md) Â· [í•œêµ­ì–´](README_ko.md) Â· [Tiáº¿ng Viá»‡t](README_vi.md) Â· [EspaÃ±ol](README_es.md) Â· [FranÃ§ais](README_fr.md) Â· [Deutsch](README_de.md) Â· [PortuguÃªs (Brasil)](README_pt-BR.md) Â· [Bahasa Indonesia](README_id.md)</sub>
 
 <br />
 
-<a href="#เริ่มต้นใช้งาน"><img alt="เริ่มต้นใช้งาน" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="https://github.com/Fukuiz/video-reverse-studio/issues"><img alt="Issues & Feedback" src="https://img.shields.io/badge/Issues%20%26%20Feedback-5865F2?style=for-the-badge&logo=github&logoColor=white" height="40"></a> <a href="https://x.com/intent/follow?screen_name=Fukuizzz"><img alt="Follow Fukuiz on X" src="https://img.shields.io/badge/Follow%20%40Fukuizzz%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
+<a href="#à¹€à¸£à¸´à¹ˆà¸¡à¸•à¹‰à¸™à¹ƒà¸Šà¹‰à¸‡à¸²à¸™"><img alt="à¹€à¸£à¸´à¹ˆà¸¡à¸•à¹‰à¸™à¹ƒà¸Šà¹‰à¸‡à¸²à¸™" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="https://github.com/Fukuiz/video-reverse-studio/issues"><img alt="Issues & Feedback" src="https://img.shields.io/badge/Issues%20%26%20Feedback-5865F2?style=for-the-badge&logo=github&logoColor=white" height="40"></a> <a href="https://x.com/intent/follow?screen_name=Fukuizzz"><img alt="Follow Fukuiz on X" src="https://img.shields.io/badge/Follow%20%40Fukuizzz%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
 
 <br /><br />
 
-<img src="../../docs/assets/readme/hero.jpg" alt="เอเจนต์เรียกใช้ VRS เพื่อแกะคลิปอ้างอิงเป็น AI Prompt Pack และแผนถ่ายทำ" width="1000" />
+<img src="../../docs/assets/readme/hero.jpg" alt="à¹€à¸­à¹€à¸ˆà¸™à¸•à¹Œà¹€à¸£à¸µà¸¢à¸à¹ƒà¸Šà¹‰ VRS à¹€à¸žà¸·à¹ˆà¸­à¹à¸à¸°à¸„à¸¥à¸´à¸›à¸­à¹‰à¸²à¸‡à¸­à¸´à¸‡à¹€à¸›à¹‡à¸™ AI Prompt Pack à¹à¸¥à¸°à¹à¸œà¸™à¸–à¹ˆà¸²à¸¢à¸—à¸³" width="1000" />
 
-<sub>VRS กำลังแกะคลิปอ้างอิงให้ AI Coding Agent — ได้ทั้ง Contact Sheet, Look Lock, จังหวะตัด และงานผู้กำกับในรอบเดียว</sub>
+<sub>VRS à¸à¸³à¸¥à¸±à¸‡à¹à¸à¸°à¸„à¸¥à¸´à¸›à¸­à¹‰à¸²à¸‡à¸­à¸´à¸‡à¹ƒà¸«à¹‰ AI Coding Agent â€” à¹„à¸”à¹‰à¸—à¸±à¹‰à¸‡ Contact Sheet, Look Lock, à¸ˆà¸±à¸‡à¸«à¸§à¸°à¸•à¸±à¸” à¹à¸¥à¸°à¸‡à¸²à¸™à¸œà¸¹à¹‰à¸à¸³à¸à¸±à¸šà¹ƒà¸™à¸£à¸­à¸šà¹€à¸”à¸µà¸¢à¸§</sub>
 
 </div>
 
-## VRS ทำอะไรได้บ้าง
+## VRS à¸—à¸³à¸­à¸°à¹„à¸£à¹„à¸”à¹‰à¸šà¹‰à¸²à¸‡
 
-เห็นมุมกล้อง จังหวะตัด หรือมู้ดแสงสีในวิดีโอแล้วอยากนำมาศึกษาหรือสร้างงานใหม่? ให้ AI Coding Agent ของคุณใช้ **VRS (Video Reverse Studio)** วิเคราะห์ได้เลย ตัว Skill จะดาวน์โหลดคลิปเพียงครั้งเดียว สกัดคีย์เฟรมที่ไม่ซ้ำกันเป็น Contact Sheet แผ่นเดียว ทำ Forensics แล้วแปลงเป็นภาษาผู้กำกับพร้อมใช้งานทันที
+à¹€à¸«à¹‡à¸™à¸¡à¸¸à¸¡à¸à¸¥à¹‰à¸­à¸‡ à¸ˆà¸±à¸‡à¸«à¸§à¸°à¸•à¸±à¸” à¸«à¸£à¸·à¸­à¸¡à¸¹à¹‰à¸”à¹à¸ªà¸‡à¸ªà¸µà¹ƒà¸™à¸§à¸´à¸”à¸µà¹‚à¸­à¹à¸¥à¹‰à¸§à¸­à¸¢à¸²à¸à¸™à¸³à¸¡à¸²à¸¨à¸¶à¸à¸©à¸²à¸«à¸£à¸·à¸­à¸ªà¸£à¹‰à¸²à¸‡à¸‡à¸²à¸™à¹ƒà¸«à¸¡à¹ˆ? à¹ƒà¸«à¹‰ AI Coding Agent à¸‚à¸­à¸‡à¸„à¸¸à¸“à¹ƒà¸Šà¹‰ **VRS (Video Reverse Studio)** à¸§à¸´à¹€à¸„à¸£à¸²à¸°à¸«à¹Œà¹„à¸”à¹‰à¹€à¸¥à¸¢ à¸•à¸±à¸§ Skill à¸ˆà¸°à¸”à¸²à¸§à¸™à¹Œà¹‚à¸«à¸¥à¸”à¸„à¸¥à¸´à¸›à¹€à¸žà¸µà¸¢à¸‡à¸„à¸£à¸±à¹‰à¸‡à¹€à¸”à¸µà¸¢à¸§ à¸ªà¸à¸±à¸”à¸„à¸µà¸¢à¹Œà¹€à¸Ÿà¸£à¸¡à¸—à¸µà¹ˆà¹„à¸¡à¹ˆà¸‹à¹‰à¸³à¸à¸±à¸™à¹€à¸›à¹‡à¸™ Contact Sheet à¹à¸œà¹ˆà¸™à¹€à¸”à¸µà¸¢à¸§ à¸—à¸³ Forensics à¹à¸¥à¹‰à¸§à¹à¸›à¸¥à¸‡à¹€à¸›à¹‡à¸™à¸ à¸²à¸©à¸²à¸œà¸¹à¹‰à¸à¸³à¸à¸±à¸šà¸žà¸£à¹‰à¸­à¸¡à¹ƒà¸Šà¹‰à¸‡à¸²à¸™à¸—à¸±à¸™à¸—à¸µ
 
-รองรับทั้ง **ภาพถ่ายจริง โฆษณา รีวิวสินค้า คลิปภาพยนตร์ AI Video แอนิเมชัน 2D/3D Motion Graphics และวิดีโออัดหน้าจอ**
+à¸£à¸­à¸‡à¸£à¸±à¸šà¸—à¸±à¹‰à¸‡ **à¸ à¸²à¸žà¸–à¹ˆà¸²à¸¢à¸ˆà¸£à¸´à¸‡ à¹‚à¸†à¸©à¸“à¸² à¸£à¸µà¸§à¸´à¸§à¸ªà¸´à¸™à¸„à¹‰à¸² à¸„à¸¥à¸´à¸›à¸ à¸²à¸žà¸¢à¸™à¸•à¸£à¹Œ AI Video à¹à¸­à¸™à¸´à¹€à¸¡à¸Šà¸±à¸™ 2D/3D Motion Graphics à¹à¸¥à¸°à¸§à¸´à¸”à¸µà¹‚à¸­à¸­à¸±à¸”à¸«à¸™à¹‰à¸²à¸ˆà¸­**
 
-## 4 ขั้นตอนการทำงาน
+## 4 à¸‚à¸±à¹‰à¸™à¸•à¸­à¸™à¸à¸²à¸£à¸—à¸³à¸‡à¸²à¸™
 
 <p align="center">
-  <img src="../../docs/assets/readme/pipeline.jpg" alt="แผนภาพ Pipeline 4 ขั้นตอนของ VRS: Acquire, Forensics, Direct, QA" width="900" />
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="à¹à¸œà¸™à¸ à¸²à¸ž Pipeline 4 à¸‚à¸±à¹‰à¸™à¸•à¸­à¸™à¸‚à¸­à¸‡ VRS: Acquire, Forensics, Direct, QA" width="900" />
 </p>
 
-1. **Acquire.** ดาวน์โหลดจาก URL ด้วย `yt-dlp` เพียงครั้งเดียว หรือรับไฟล์ในเครื่อง แล้วรวมคีย์เฟรมที่ตัดภาพซ้ำเป็น `survey_sheet.jpg` แผ่นเดียว (เวลาของแต่ละช่องอยู่ใน `survey.json`)
-2. **Forensics.** ส่งไฟล์เข้า `rea-video decompose` (ใส่ `--no-packaging` เพื่อข้ามซับไตเติลและสติกเกอร์) อ่านเฉพาะ `VIDEO.md`, `video/look.md` และ `video/rhythm.md` แล้วทำ Visual Review
-3. **Direct.** แปลงผลลัพธ์เป็นภาษาผู้กำกับตามโหมดที่เลือก โดยอ้างอิง `references/shot-grammar.md`
-4. **QA.** ใช้ Playwright แคปภาพพรีวิวเพื่อตรวจงาน โดยจัดการ Dev Server อย่างปลอดภัยผ่าน `scripts/with_server.py`
+1. **Acquire.** à¸”à¸²à¸§à¸™à¹Œà¹‚à¸«à¸¥à¸”à¸ˆà¸²à¸ URL à¸”à¹‰à¸§à¸¢ `yt-dlp` à¹€à¸žà¸µà¸¢à¸‡à¸„à¸£à¸±à¹‰à¸‡à¹€à¸”à¸µà¸¢à¸§ à¸«à¸£à¸·à¸­à¸£à¸±à¸šà¹„à¸Ÿà¸¥à¹Œà¹ƒà¸™à¹€à¸„à¸£à¸·à¹ˆà¸­à¸‡ à¹à¸¥à¹‰à¸§à¸£à¸§à¸¡à¸„à¸µà¸¢à¹Œà¹€à¸Ÿà¸£à¸¡à¸—à¸µà¹ˆà¸•à¸±à¸”à¸ à¸²à¸žà¸‹à¹‰à¸³à¹€à¸›à¹‡à¸™ `survey_sheet.jpg` à¹à¸œà¹ˆà¸™à¹€à¸”à¸µà¸¢à¸§ (à¹€à¸§à¸¥à¸²à¸‚à¸­à¸‡à¹à¸•à¹ˆà¸¥à¸°à¸Šà¹ˆà¸­à¸‡à¸­à¸¢à¸¹à¹ˆà¹ƒà¸™ `survey.json`)
+2. **Forensics.** à¸ªà¹ˆà¸‡à¹„à¸Ÿà¸¥à¹Œà¹€à¸‚à¹‰à¸² `rea-video decompose` (à¹ƒà¸ªà¹ˆ `--no-packaging` à¹€à¸žà¸·à¹ˆà¸­à¸‚à¹‰à¸²à¸¡à¸‹à¸±à¸šà¹„à¸•à¹€à¸•à¸´à¸¥à¹à¸¥à¸°à¸ªà¸•à¸´à¸à¹€à¸à¸­à¸£à¹Œ) à¸­à¹ˆà¸²à¸™à¹€à¸‰à¸žà¸²à¸° `VIDEO.md`, `video/look.md` à¹à¸¥à¸° `video/rhythm.md` à¹à¸¥à¹‰à¸§à¸—à¸³ Visual Review
+3. **Direct.** à¹à¸›à¸¥à¸‡à¸œà¸¥à¸¥à¸±à¸žà¸˜à¹Œà¹€à¸›à¹‡à¸™à¸ à¸²à¸©à¸²à¸œà¸¹à¹‰à¸à¸³à¸à¸±à¸šà¸•à¸²à¸¡à¹‚à¸«à¸¡à¸”à¸—à¸µà¹ˆà¹€à¸¥à¸·à¸­à¸ à¹‚à¸”à¸¢à¸­à¹‰à¸²à¸‡à¸­à¸´à¸‡ `references/shot-grammar.md`
+4. **QA.** à¹ƒà¸Šà¹‰ Playwright à¹à¸„à¸›à¸ à¸²à¸žà¸žà¸£à¸µà¸§à¸´à¸§à¹€à¸žà¸·à¹ˆà¸­à¸•à¸£à¸§à¸ˆà¸‡à¸²à¸™ à¹‚à¸”à¸¢à¸ˆà¸±à¸”à¸à¸²à¸£ Dev Server à¸­à¸¢à¹ˆà¸²à¸‡à¸›à¸¥à¸­à¸”à¸ à¸±à¸¢à¸œà¹ˆà¸²à¸™ `scripts/with_server.py`
 
-## โหมดส่งมอบ
+## à¹‚à¸«à¸¡à¸”à¸ªà¹ˆà¸‡à¸¡à¸­à¸š
 
-| โหมด | ผลลัพธ์ | เหมาะกับงานแบบไหน |
+| à¹‚à¸«à¸¡à¸” | à¸œà¸¥à¸¥à¸±à¸žà¸˜à¹Œ | à¹€à¸«à¸¡à¸²à¸°à¸à¸±à¸šà¸‡à¸²à¸™à¹à¸šà¸šà¹„à¸«à¸™ |
 |---|---|---|
-| `prompt` | AI Video Prompt Pack | นำไปสร้างคลิปต่อใน Veo, Sora, Kling, Runway, Seedance, Hailuo, MiniMax |
-| `shoot` | แผนถ่ายทำจริง | ระบุกล้อง เลนส์ ผังไฟ Key/Fill/Rim เกรดสี จังหวะตัด และพร็อพ |
-| `code` | สเปก Remotion / Three.js / HyperFrames | เขียนโค้ดแอนิเมชัน/3D แล้วให้ Playwright ตรวจพรีวิว |
-| `clone` | สูตรสไตล์ (Style Formula) | สร้างคลิปใหม่ด้วยเนื้อหาต้นฉบับทั้งหมด แต่คงโครงสร้าง จังหวะ แสงสี และระบบ Overlay |
+| `prompt` | AI Video Prompt Pack | à¸™à¸³à¹„à¸›à¸ªà¸£à¹‰à¸²à¸‡à¸„à¸¥à¸´à¸›à¸•à¹ˆà¸­à¹ƒà¸™ Veo, Sora, Kling, Runway, Seedance, Hailuo, MiniMax |
+| `shoot` | à¹à¸œà¸™à¸–à¹ˆà¸²à¸¢à¸—à¸³à¸ˆà¸£à¸´à¸‡ | à¸£à¸°à¸šà¸¸à¸à¸¥à¹‰à¸­à¸‡ à¹€à¸¥à¸™à¸ªà¹Œ à¸œà¸±à¸‡à¹„à¸Ÿ Key/Fill/Rim à¹€à¸à¸£à¸”à¸ªà¸µ à¸ˆà¸±à¸‡à¸«à¸§à¸°à¸•à¸±à¸” à¹à¸¥à¸°à¸žà¸£à¹‡à¸­à¸ž |
+| `code` | à¸ªà¹€à¸›à¸ Remotion / Three.js / HyperFrames | à¹€à¸‚à¸µà¸¢à¸™à¹‚à¸„à¹‰à¸”à¹à¸­à¸™à¸´à¹€à¸¡à¸Šà¸±à¸™/3D à¹à¸¥à¹‰à¸§à¹ƒà¸«à¹‰ Playwright à¸•à¸£à¸§à¸ˆà¸žà¸£à¸µà¸§à¸´à¸§ |
+| `clone` | à¸ªà¸¹à¸•à¸£à¸ªà¹„à¸•à¸¥à¹Œ (Style Formula) | à¸ªà¸£à¹‰à¸²à¸‡à¸„à¸¥à¸´à¸›à¹ƒà¸«à¸¡à¹ˆà¸”à¹‰à¸§à¸¢à¹€à¸™à¸·à¹‰à¸­à¸«à¸²à¸•à¹‰à¸™à¸‰à¸šà¸±à¸šà¸—à¸±à¹‰à¸‡à¸«à¸¡à¸” à¹à¸•à¹ˆà¸„à¸‡à¹‚à¸„à¸£à¸‡à¸ªà¸£à¹‰à¸²à¸‡ à¸ˆà¸±à¸‡à¸«à¸§à¸° à¹à¸ªà¸‡à¸ªà¸µ à¹à¸¥à¸°à¸£à¸°à¸šà¸š Overlay |
 
-> **หลักความถูกต้อง:** โหมด `clone` และพรอมป์ตที่แกะจากคลิปที่ไม่มีสิทธิ์ จะถอดเฉพาะเทคนิคงานภาพ แสง และจังหวะไปใช้กับ **เนื้อหา ตัวละคร บท โลโก้ และเพลงใหม่ทั้งหมด** ไม่คัดลอกต้นฉบับ
+> **à¸«à¸¥à¸±à¸à¸„à¸§à¸²à¸¡à¸–à¸¹à¸à¸•à¹‰à¸­à¸‡:** à¹‚à¸«à¸¡à¸” `clone` à¹à¸¥à¸°à¸žà¸£à¸­à¸¡à¸›à¹Œà¸•à¸—à¸µà¹ˆà¹à¸à¸°à¸ˆà¸²à¸à¸„à¸¥à¸´à¸›à¸—à¸µà¹ˆà¹„à¸¡à¹ˆà¸¡à¸µà¸ªà¸´à¸—à¸˜à¸´à¹Œ à¸ˆà¸°à¸–à¸­à¸”à¹€à¸‰à¸žà¸²à¸°à¹€à¸—à¸„à¸™à¸´à¸„à¸‡à¸²à¸™à¸ à¸²à¸ž à¹à¸ªà¸‡ à¹à¸¥à¸°à¸ˆà¸±à¸‡à¸«à¸§à¸°à¹„à¸›à¹ƒà¸Šà¹‰à¸à¸±à¸š **à¹€à¸™à¸·à¹‰à¸­à¸«à¸² à¸•à¸±à¸§à¸¥à¸°à¸„à¸£ à¸šà¸— à¹‚à¸¥à¹‚à¸à¹‰ à¹à¸¥à¸°à¹€à¸žà¸¥à¸‡à¹ƒà¸«à¸¡à¹ˆà¸—à¸±à¹‰à¸‡à¸«à¸¡à¸”** à¹„à¸¡à¹ˆà¸„à¸±à¸”à¸¥à¸­à¸à¸•à¹‰à¸™à¸‰à¸šà¸±à¸š
 
-## ตัวอย่างผลงาน (Showcases)
+## à¸•à¸±à¸§à¸­à¸¢à¹ˆà¸²à¸‡à¸œà¸¥à¸‡à¸²à¸™ (Showcases)
 
-ทุกเวิร์กโฟลว์เริ่มจากคลิปอ้างอิงเดียวและคำสั่งเดียวไปยัง AI Coding Agent ของคุณ
+à¸—à¸¸à¸à¹€à¸§à¸´à¸£à¹Œà¸à¹‚à¸Ÿà¸¥à¸§à¹Œà¹€à¸£à¸´à¹ˆà¸¡à¸ˆà¸²à¸à¸„à¸¥à¸´à¸›à¸­à¹‰à¸²à¸‡à¸­à¸´à¸‡à¹€à¸”à¸µà¸¢à¸§à¹à¸¥à¸°à¸„à¸³à¸ªà¸±à¹ˆà¸‡à¹€à¸”à¸µà¸¢à¸§à¹„à¸›à¸¢à¸±à¸‡ AI Coding Agent à¸‚à¸­à¸‡à¸„à¸¸à¸“
 
-### โฆษณา → แผนถ่ายทำและผังไฟจริง (`--mode shoot`)
+### à¹‚à¸†à¸©à¸“à¸² â†’ à¹à¸œà¸™à¸–à¹ˆà¸²à¸¢à¸—à¸³à¹à¸¥à¸°à¸œà¸±à¸‡à¹„à¸Ÿà¸ˆà¸£à¸´à¸‡ (`--mode shoot`)
 
-<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS แกะโฆษณาเป็นแผนถ่ายทำจริงพร้อมผังไฟ 3 จุด เลนส์ 35mm และโทนสี" width="850" />
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS à¹à¸à¸°à¹‚à¸†à¸©à¸“à¸²à¹€à¸›à¹‡à¸™à¹à¸œà¸™à¸–à¹ˆà¸²à¸¢à¸—à¸³à¸ˆà¸£à¸´à¸‡à¸žà¸£à¹‰à¸­à¸¡à¸œà¸±à¸‡à¹„à¸Ÿ 3 à¸ˆà¸¸à¸” à¹€à¸¥à¸™à¸ªà¹Œ 35mm à¹à¸¥à¸°à¹‚à¸—à¸™à¸ªà¸µ" width="850" />
 
-<sub>แปลงคลิปอ้างอิงเป็นผังจัดวางกล้อง ผังไฟ 3 จุด (Key/Fill/Rim) ระยะเลนส์ จังหวะตัด และโทนสีพร้อมถ่ายจริง</sub>
+<sub>à¹à¸›à¸¥à¸‡à¸„à¸¥à¸´à¸›à¸­à¹‰à¸²à¸‡à¸­à¸´à¸‡à¹€à¸›à¹‡à¸™à¸œà¸±à¸‡à¸ˆà¸±à¸”à¸§à¸²à¸‡à¸à¸¥à¹‰à¸­à¸‡ à¸œà¸±à¸‡à¹„à¸Ÿ 3 à¸ˆà¸¸à¸” (Key/Fill/Rim) à¸£à¸°à¸¢à¸°à¹€à¸¥à¸™à¸ªà¹Œ à¸ˆà¸±à¸‡à¸«à¸§à¸°à¸•à¸±à¸” à¹à¸¥à¸°à¹‚à¸—à¸™à¸ªà¸µà¸žà¸£à¹‰à¸­à¸¡à¸–à¹ˆà¸²à¸¢à¸ˆà¸£à¸´à¸‡</sub>
 
-### Motion Ad → โค้ด Remotion / Three.js + Playwright QA (`--mode code`)
+### Motion Ad â†’ à¹‚à¸„à¹‰à¸” Remotion / Three.js + Playwright QA (`--mode code`)
 
-<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS แกะงาน Motion Graphics เป็นโค้ด Remotion และตรวจสอบเฟรมด้วย Playwright QA" width="850" />
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS à¹à¸à¸°à¸‡à¸²à¸™ Motion Graphics à¹€à¸›à¹‡à¸™à¹‚à¸„à¹‰à¸” Remotion à¹à¸¥à¸°à¸•à¸£à¸§à¸ˆà¸ªà¸­à¸šà¹€à¸Ÿà¸£à¸¡à¸”à¹‰à¸§à¸¢ Playwright QA" width="850" />
 
-<sub>แปลงงาน Motion Graphics เป็นสเปกโค้ด Remotion / Three.js / HyperFrames พร้อมให้ Playwright แคปตรวจเฟรมพรีวิวอัตโนมัติ</sub>
+<sub>à¹à¸›à¸¥à¸‡à¸‡à¸²à¸™ Motion Graphics à¹€à¸›à¹‡à¸™à¸ªà¹€à¸›à¸à¹‚à¸„à¹‰à¸” Remotion / Three.js / HyperFrames à¸žà¸£à¹‰à¸­à¸¡à¹ƒà¸«à¹‰ Playwright à¹à¸„à¸›à¸•à¸£à¸§à¸ˆà¹€à¸Ÿà¸£à¸¡à¸žà¸£à¸µà¸§à¸´à¸§à¸­à¸±à¸•à¹‚à¸™à¸¡à¸±à¸•à¸´</sub>
 
-## เริ่มต้นใช้งาน
+## à¹€à¸£à¸´à¹ˆà¸¡à¸•à¹‰à¸™à¹ƒà¸Šà¹‰à¸‡à¸²à¸™
 
-### สิ่งที่ต้องมี
+### à¸ªà¸´à¹ˆà¸‡à¸—à¸µà¹ˆà¸•à¹‰à¸­à¸‡à¸¡à¸µ
 
-- **Python 3.12** (รุ่นที่รองรับร่วมกับ `rea-video`)
-- **ffmpeg** และ **ffprobe**
+- **Python 3.12** (à¸£à¸¸à¹ˆà¸™à¸—à¸µà¹ˆà¸£à¸­à¸‡à¸£à¸±à¸šà¸£à¹ˆà¸§à¸¡à¸à¸±à¸š `rea-video`)
+- **ffmpeg** à¹à¸¥à¸° **ffprobe**
 
 **macOS / Linux:**
 
 ```bash
 bash scripts/setup.sh
-bash scripts/setup.sh --install          # ติดตั้ง yt-dlp ถ้ายังไม่มี
-bash scripts/setup.sh --with-rea         # ติดตั้ง rea-video จาก GitHub
-bash scripts/setup.sh --with-playwright  # ติดตั้ง Playwright และ Chromium
+bash scripts/setup.sh --install          # à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡ yt-dlp à¸–à¹‰à¸²à¸¢à¸±à¸‡à¹„à¸¡à¹ˆà¸¡à¸µ
+bash scripts/setup.sh --with-rea         # à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡ rea-video à¸ˆà¸²à¸ GitHub
+bash scripts/setup.sh --with-playwright  # à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡ Playwright à¹à¸¥à¸° Chromium
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
 .\scripts\setup.ps1
-.\scripts\setup.ps1 --install          # ติดตั้ง yt-dlp ถ้ายังไม่มี
-.\scripts\setup.ps1 --with-rea         # ติดตั้ง rea-video จาก GitHub
-.\scripts\setup.ps1 --with-playwright  # ติดตั้ง Playwright และ Chromium
+.\scripts\setup.ps1 --install          # à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡ yt-dlp à¸–à¹‰à¸²à¸¢à¸±à¸‡à¹„à¸¡à¹ˆà¸¡à¸µ
+.\scripts\setup.ps1 --with-rea         # à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡ rea-video à¸ˆà¸²à¸ GitHub
+.\scripts\setup.ps1 --with-playwright  # à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡ Playwright à¹à¸¥à¸° Chromium
 ```
 
-สคริปต์จะเรียก `py -3.12` ให้อัตโนมัติบน Windows ไม่ใช้ `sudo` และไม่ขอ API Key
+à¸ªà¸„à¸£à¸´à¸›à¸•à¹Œà¸ˆà¸°à¹€à¸£à¸µà¸¢à¸ `py -3.12` à¹ƒà¸«à¹‰à¸­à¸±à¸•à¹‚à¸™à¸¡à¸±à¸•à¸´à¸šà¸™ Windows à¹„à¸¡à¹ˆà¹ƒà¸Šà¹‰ `sudo` à¹à¸¥à¸°à¹„à¸¡à¹ˆà¸‚à¸­ API Key
 
-### ติดตั้งสำหรับ AI Coding Agents
+### à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡à¸ªà¸³à¸«à¸£à¸±à¸š AI Coding Agents
 
-โคลนรีโปนี้ไปวางในโฟลเดอร์ Skills ของเอเจนต์ที่คุณใช้งาน:
+à¹‚à¸„à¸¥à¸™à¸£à¸µà¹‚à¸›à¸™à¸µà¹‰à¹„à¸›à¸§à¸²à¸‡à¹ƒà¸™à¹‚à¸Ÿà¸¥à¹€à¸”à¸­à¸£à¹Œ Skills à¸‚à¸­à¸‡à¹€à¸­à¹€à¸ˆà¸™à¸•à¹Œà¸—à¸µà¹ˆà¸„à¸¸à¸“à¹ƒà¸Šà¹‰à¸‡à¸²à¸™:
 
-- **Antigravity:** `~/.gemini/config/skills/video-reverse-studio` *(หรือระดับโปรเจกต์ `.agents/skills/video-reverse-studio`)*
-- **Codex:** `~/.codex/skills/video-reverse-studio` *(หรือ `.agents/skills/video-reverse-studio`)*
+- **Antigravity:** `~/.gemini/config/skills/video-reverse-studio` *(à¸«à¸£à¸·à¸­à¸£à¸°à¸”à¸±à¸šà¹‚à¸›à¸£à¹€à¸ˆà¸à¸•à¹Œ `.agents/skills/video-reverse-studio`)*
+- **Codex:** `~/.codex/skills/video-reverse-studio` *(à¸«à¸£à¸·à¸­ `.agents/skills/video-reverse-studio`)*
 - **Claude Code:** `~/.claude/skills/video-reverse-studio`
-- **Cursor:** `~/.cursor/skills/video-reverse-studio` *(หรือระดับโปรเจกต์ `.cursor/skills/video-reverse-studio`)*
+- **Cursor:** `~/.cursor/skills/video-reverse-studio` *(à¸«à¸£à¸·à¸­à¸£à¸°à¸”à¸±à¸šà¹‚à¸›à¸£à¹€à¸ˆà¸à¸•à¹Œ `.cursor/skills/video-reverse-studio`)*
 
-ตัวอย่างคำสั่งติดตั้งทันที:
+à¸•à¸±à¸§à¸­à¸¢à¹ˆà¸²à¸‡à¸„à¸³à¸ªà¸±à¹ˆà¸‡à¸•à¸´à¸”à¸•à¸±à¹‰à¸‡à¸—à¸±à¸™à¸—à¸µ:
 
 ```bash
 # Antigravity (global)
@@ -125,15 +125,15 @@ git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.codex/skills/vid
 git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.claude/skills/video-reverse-studio
 ```
 
-## ตัวอย่างการใช้งาน
+## à¸•à¸±à¸§à¸­à¸¢à¹ˆà¸²à¸‡à¸à¸²à¸£à¹ƒà¸Šà¹‰à¸‡à¸²à¸™
 
-รันครบทุกขั้นตอนจาก URL:
+à¸£à¸±à¸™à¸„à¸£à¸šà¸—à¸¸à¸à¸‚à¸±à¹‰à¸™à¸•à¸­à¸™à¸ˆà¸²à¸ URL:
 
 ```bash
 python3 scripts/vrs.py run "https://example.com/clip.mp4" -o out/job --mode prompt --no-packaging
 ```
 
-หรือรันทีละขั้นกับไฟล์ในเครื่องโดยไม่ต้องโหลดซ้ำ:
+à¸«à¸£à¸·à¸­à¸£à¸±à¸™à¸—à¸µà¸¥à¸°à¸‚à¸±à¹‰à¸™à¸à¸±à¸šà¹„à¸Ÿà¸¥à¹Œà¹ƒà¸™à¹€à¸„à¸£à¸·à¹ˆà¸­à¸‡à¹‚à¸”à¸¢à¹„à¸¡à¹ˆà¸•à¹‰à¸­à¸‡à¹‚à¸«à¸¥à¸”à¸‹à¹‰à¸³:
 
 ```bash
 python3 scripts/vrs.py acquire ./clip.mp4 -o out/job
@@ -141,39 +141,39 @@ python3 scripts/vrs.py forensics out/job --no-packaging
 python3 scripts/vrs.py direct out/job --mode shoot
 ```
 
-ตรวจพรีวิว HTML ด้วย Playwright QA:
+à¸•à¸£à¸§à¸ˆà¸žà¸£à¸µà¸§à¸´à¸§ HTML à¸”à¹‰à¸§à¸¢ Playwright QA:
 
 ```bash
 python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job/qa
 ```
 
-เปิด `survey_sheet.jpg` เพียงใบเดียวเพื่อดูภาพรวมทั้งคลิป เวลาของแต่ละช่องอยู่ใน `survey.json`
+à¹€à¸›à¸´à¸” `survey_sheet.jpg` à¹€à¸žà¸µà¸¢à¸‡à¹ƒà¸šà¹€à¸”à¸µà¸¢à¸§à¹€à¸žà¸·à¹ˆà¸­à¸”à¸¹à¸ à¸²à¸žà¸£à¸§à¸¡à¸—à¸±à¹‰à¸‡à¸„à¸¥à¸´à¸› à¹€à¸§à¸¥à¸²à¸‚à¸­à¸‡à¹à¸•à¹ˆà¸¥à¸°à¸Šà¹ˆà¸­à¸‡à¸­à¸¢à¸¹à¹ˆà¹ƒà¸™ `survey.json`
 
-## โครงสร้างโปรเจกต์
+## à¹‚à¸„à¸£à¸‡à¸ªà¸£à¹‰à¸²à¸‡à¹‚à¸›à¸£à¹€à¸ˆà¸à¸•à¹Œ
 
 ```text
 video-reverse-studio/
-├── SKILL.md                    คู่มือหลักสำหรับเอเจนต์ (< 150 บรรทัด)
-├── README.md                   ภาพรวม ตัวอย่างผลงาน และวิธีเริ่มต้น
-├── scripts/
-│   ├── vrs.py                  CLI หลักของไปป์ไลน์ (acquire, forensics, direct, qa, run)
-│   ├── with_server.py          ตัวจัดการ dev server สำหรับ Playwright QA
-│   ├── setup.sh                สคริปต์ติดตั้งบน macOS / Linux
-│   └── setup.ps1               สคริปต์ติดตั้งบน Windows PowerShell
-├── references/                 เปิดอ่านเฉพาะขั้นตอนที่จำเป็น
-│   ├── shot-grammar.md         ภาษาผู้กำกับ: กล้อง เลนส์ แสง จังหวะ ทิศทางภาพ
-│   ├── look-checklist.md       เช็กลิสต์ทำ Visual Review ร่วมกับ rea-video
-│   ├── qa-patterns.md          แนวทางตรวจพรีวิวด้วย Playwright QA
-│   └── output-modes.md         เทมเพลตผลลัพธ์ (prompt, shoot, code, clone)
-├── docs/
-│   ├── assets/                 โลโก้ แผนภาพ และภาพ Showcase ของ README
-│   └── readme/                 ไฟล์ README แปลครบ 11 ภาษา
-├── THIRD_PARTY_LICENSES/       ไฟล์ลิขสิทธิ์ต้นทางที่เก็บรักษาไว้ครบถ้วน
-├── NOTICE                      รายละเอียดเครดิตและการดัดแปลงรายไฟล์
-└── LICENSE                     Apache-2.0
+â”œâ”€â”€ SKILL.md                    à¸„à¸¹à¹ˆà¸¡à¸·à¸­à¸«à¸¥à¸±à¸à¸ªà¸³à¸«à¸£à¸±à¸šà¹€à¸­à¹€à¸ˆà¸™à¸•à¹Œ (< 150 à¸šà¸£à¸£à¸—à¸±à¸”)
+â”œâ”€â”€ README.md                   à¸ à¸²à¸žà¸£à¸§à¸¡ à¸•à¸±à¸§à¸­à¸¢à¹ˆà¸²à¸‡à¸œà¸¥à¸‡à¸²à¸™ à¹à¸¥à¸°à¸§à¸´à¸˜à¸µà¹€à¸£à¸´à¹ˆà¸¡à¸•à¹‰à¸™
+â”œâ”€â”€ scripts/
+â”‚   â”œâ”€â”€ vrs.py                  CLI à¸«à¸¥à¸±à¸à¸‚à¸­à¸‡à¹„à¸›à¸›à¹Œà¹„à¸¥à¸™à¹Œ (acquire, forensics, direct, qa, run)
+â”‚   â”œâ”€â”€ with_server.py          à¸•à¸±à¸§à¸ˆà¸±à¸”à¸à¸²à¸£ dev server à¸ªà¸³à¸«à¸£à¸±à¸š Playwright QA
+â”‚   â”œâ”€â”€ setup.sh                à¸ªà¸„à¸£à¸´à¸›à¸•à¹Œà¸•à¸´à¸”à¸•à¸±à¹‰à¸‡à¸šà¸™ macOS / Linux
+â”‚   â””â”€â”€ setup.ps1               à¸ªà¸„à¸£à¸´à¸›à¸•à¹Œà¸•à¸´à¸”à¸•à¸±à¹‰à¸‡à¸šà¸™ Windows PowerShell
+â”œâ”€â”€ references/                 à¹€à¸›à¸´à¸”à¸­à¹ˆà¸²à¸™à¹€à¸‰à¸žà¸²à¸°à¸‚à¸±à¹‰à¸™à¸•à¸­à¸™à¸—à¸µà¹ˆà¸ˆà¸³à¹€à¸›à¹‡à¸™
+â”‚   â”œâ”€â”€ shot-grammar.md         à¸ à¸²à¸©à¸²à¸œà¸¹à¹‰à¸à¸³à¸à¸±à¸š: à¸à¸¥à¹‰à¸­à¸‡ à¹€à¸¥à¸™à¸ªà¹Œ à¹à¸ªà¸‡ à¸ˆà¸±à¸‡à¸«à¸§à¸° à¸—à¸´à¸¨à¸—à¸²à¸‡à¸ à¸²à¸ž
+â”‚   â”œâ”€â”€ look-checklist.md       à¹€à¸Šà¹‡à¸à¸¥à¸´à¸ªà¸•à¹Œà¸—à¸³ Visual Review à¸£à¹ˆà¸§à¸¡à¸à¸±à¸š rea-video
+â”‚   â”œâ”€â”€ qa-patterns.md          à¹à¸™à¸§à¸—à¸²à¸‡à¸•à¸£à¸§à¸ˆà¸žà¸£à¸µà¸§à¸´à¸§à¸”à¹‰à¸§à¸¢ Playwright QA
+â”‚   â””â”€â”€ output-modes.md         à¹€à¸—à¸¡à¹€à¸žà¸¥à¸•à¸œà¸¥à¸¥à¸±à¸žà¸˜à¹Œ (prompt, shoot, code, clone)
+â”œâ”€â”€ docs/
+â”‚   â”œâ”€â”€ assets/                 à¹‚à¸¥à¹‚à¸à¹‰ à¹à¸œà¸™à¸ à¸²à¸ž à¹à¸¥à¸°à¸ à¸²à¸ž Showcase à¸‚à¸­à¸‡ README
+â”‚   â””â”€â”€ readme/                 à¹„à¸Ÿà¸¥à¹Œ README à¹à¸›à¸¥à¸„à¸£à¸š 11 à¸ à¸²à¸©à¸²
+â”œâ”€â”€ THIRD_PARTY_LICENSES/       à¹„à¸Ÿà¸¥à¹Œà¸¥à¸´à¸‚à¸ªà¸´à¸—à¸˜à¸´à¹Œà¸•à¹‰à¸™à¸—à¸²à¸‡à¸—à¸µà¹ˆà¹€à¸à¹‡à¸šà¸£à¸±à¸à¸©à¸²à¹„à¸§à¹‰à¸„à¸£à¸šà¸–à¹‰à¸§à¸™
+â”œâ”€â”€ NOTICE                      à¸£à¸²à¸¢à¸¥à¸°à¹€à¸­à¸µà¸¢à¸”à¹€à¸„à¸£à¸”à¸´à¸•à¹à¸¥à¸°à¸à¸²à¸£à¸”à¸±à¸”à¹à¸›à¸¥à¸‡à¸£à¸²à¸¢à¹„à¸Ÿà¸¥à¹Œ
+â””â”€â”€ LICENSE                     Apache-2.0
 ```
 
-`SKILL.md` คือคู่มือหลักสำหรับเอเจนต์ (ไม่เกิน 150 บรรทัด) ส่วนไฟล์ใน `references/` จะถูกเปิดอ่านเฉพาะขั้นตอนที่จำเป็น
+`SKILL.md` à¸„à¸·à¸­à¸„à¸¹à¹ˆà¸¡à¸·à¸­à¸«à¸¥à¸±à¸à¸ªà¸³à¸«à¸£à¸±à¸šà¹€à¸­à¹€à¸ˆà¸™à¸•à¹Œ (à¹„à¸¡à¹ˆà¹€à¸à¸´à¸™ 150 à¸šà¸£à¸£à¸—à¸±à¸”) à¸ªà¹ˆà¸§à¸™à¹„à¸Ÿà¸¥à¹Œà¹ƒà¸™ `references/` à¸ˆà¸°à¸–à¸¹à¸à¹€à¸›à¸´à¸”à¸­à¹ˆà¸²à¸™à¹€à¸‰à¸žà¸²à¸°à¸‚à¸±à¹‰à¸™à¸•à¸­à¸™à¸—à¸µà¹ˆà¸ˆà¸³à¹€à¸›à¹‡à¸™
 
 ## Star history
 
@@ -185,19 +185,19 @@ video-reverse-studio/
   </picture>
 </a>
 
-## ลิขสิทธิ์และเครดิต
+## à¸¥à¸´à¸‚à¸ªà¸´à¸—à¸˜à¸´à¹Œà¹à¸¥à¸°à¹€à¸„à¸£à¸”à¸´à¸•
 
-ผู้จัดทำ: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz))
+à¸œà¸¹à¹‰à¸ˆà¸±à¸”à¸—à¸³: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz))
 
-ใช้สัญญา **Apache-2.0** เพื่อรวมองค์ประกอบต้นทางทั้ง MIT และ Apache-2.0 ได้อย่างถูกต้อง รายละเอียดรายไฟล์อยู่ใน [NOTICE](../../NOTICE)
+à¹ƒà¸Šà¹‰à¸ªà¸±à¸à¸à¸² **Apache-2.0** à¹€à¸žà¸·à¹ˆà¸­à¸£à¸§à¸¡à¸­à¸‡à¸„à¹Œà¸›à¸£à¸°à¸à¸­à¸šà¸•à¹‰à¸™à¸—à¸²à¸‡à¸—à¸±à¹‰à¸‡ MIT à¹à¸¥à¸° Apache-2.0 à¹„à¸”à¹‰à¸­à¸¢à¹ˆà¸²à¸‡à¸–à¸¹à¸à¸•à¹‰à¸­à¸‡ à¸£à¸²à¸¢à¸¥à¸°à¹€à¸­à¸µà¸¢à¸”à¸£à¸²à¸¢à¹„à¸Ÿà¸¥à¹Œà¸­à¸¢à¸¹à¹ˆà¹ƒà¸™ [NOTICE](../../NOTICE)
 
-| ต้นทาง | สัญญา | ไฟล์ลิขสิทธิ์ในรีโป |
+| à¸•à¹‰à¸™à¸—à¸²à¸‡ | à¸ªà¸±à¸à¸à¸² | à¹„à¸Ÿà¸¥à¹Œà¸¥à¸´à¸‚à¸ªà¸´à¸—à¸˜à¸´à¹Œà¹ƒà¸™à¸£à¸µà¹‚à¸› |
 |---|---|---|
 | rea-video, Copyright 2026 JuneYaooo | Apache-2.0 | [`THIRD_PARTY_LICENSES/rea-video-APACHE-2.0.txt`](../../THIRD_PARTY_LICENSES/rea-video-APACHE-2.0.txt) |
 | watch, Copyright (c) 2026 Bradley Bonanno | MIT | [`THIRD_PARTY_LICENSES/claude-video-MIT.txt`](../../THIRD_PARTY_LICENSES/claude-video-MIT.txt) |
 | cinematic-skills, Copyright (c) 2026 AustinZ21 | MIT | [`THIRD_PARTY_LICENSES/cinematic-skills-MIT.txt`](../../THIRD_PARTY_LICENSES/cinematic-skills-MIT.txt) |
-| webapp-testing จาก anthropics/skills | Apache-2.0 | [`THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt`](../../THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt) |
+| webapp-testing à¸ˆà¸²à¸ anthropics/skills | Apache-2.0 | [`THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt`](../../THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt) |
 
-เครดิตโครงสร้างช็อตของ Adrian Punk (`@AdrianPunk115`) อยู่ใน [NOTICE](../../NOTICE) และ [`references/shot-grammar.md`](../../references/shot-grammar.md)
+à¹€à¸„à¸£à¸”à¸´à¸•à¹‚à¸„à¸£à¸‡à¸ªà¸£à¹‰à¸²à¸‡à¸Šà¹‡à¸­à¸•à¸‚à¸­à¸‡ Adrian Punk (`@AdrianPunk115`) à¸­à¸¢à¸¹à¹ˆà¹ƒà¸™ [NOTICE](../../NOTICE) à¹à¸¥à¸° [`references/shot-grammar.md`](../../references/shot-grammar.md)
 
-> อย่า commit คลิปอ้างอิง รูปแคปจาก YouTube, `.env` หรือไฟล์คุกกี้ — `.gitignore` ตั้งค่าป้องกันไว้แล้ว
+> à¸­à¸¢à¹ˆà¸² commit à¸„à¸¥à¸´à¸›à¸­à¹‰à¸²à¸‡à¸­à¸´à¸‡ à¸£à¸¹à¸›à¹à¸„à¸›à¸ˆà¸²à¸ YouTube, `.env` à¸«à¸£à¸·à¸­à¹„à¸Ÿà¸¥à¹Œà¸„à¸¸à¸à¸à¸µà¹‰ â€” `.gitignore` à¸•à¸±à¹‰à¸‡à¸„à¹ˆà¸²à¸›à¹‰à¸­à¸‡à¸à¸±à¸™à¹„à¸§à¹‰à¹à¸¥à¹‰à¸§
