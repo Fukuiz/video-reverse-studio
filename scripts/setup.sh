@@ -92,6 +92,8 @@ fi
 
 if command -v rea-video >/dev/null 2>&1; then
   echo "found rea-video"
+elif "$PY" -m rea_video --help >/dev/null 2>&1; then
+  echo "found rea-video via $PY -m rea_video"
 else
   echo "rea-video not installed (optional). Add --with-rea to install it."
 fi

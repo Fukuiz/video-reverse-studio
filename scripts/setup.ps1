@@ -49,6 +49,20 @@ function Invoke-Python {
     }
 }
 
+function Test-PythonCommand {
+    param([string[]]$ArgumentList)
+    $prev = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    try {
+        Invoke-Python -ArgumentList $ArgumentList 2>&1 | Out-Null
+        return ($LASTEXITCODE -eq 0)
+    } catch {
+        return $false
+    } finally {
+        $ErrorActionPreference = $prev
+    }
+}
+
 $versionText = Invoke-Python -ArgumentList @(
     "-c",
     "import sys; print(f'{sys.version_info[0]}.{sys.version_info[1]}.{sys.version_info[2]}')"
@@ -74,13 +88,13 @@ $ytdlp = Get-Command yt-dlp -ErrorAction SilentlyContinue
 if ($ytdlp) {
     Write-Output "found yt-dlp"
 } else {
-    Invoke-Python -ArgumentList @("-m", "yt_dlp", "--version") | Out-Null
-    if ($LASTEXITCODE -eq 0) {
+    if (Test-PythonCommand -ArgumentList @("-m", "yt_dlp", "--version")) {
         Write-Output "found yt-dlp via python -m yt_dlp"
     } elseif ($Install) {
         Invoke-Python -ArgumentList @("-m", "pip", "install", "--user", "yt-dlp")
-        Invoke-Python -ArgumentList @("-m", "yt_dlp", "--version") | Out-Null
-        if ($LASTEXITCODE -ne 0) { throw "yt-dlp installed but python -m yt_dlp failed." }
+        if (-not (Test-PythonCommand -ArgumentList @("-m", "yt_dlp", "--version"))) {
+            throw "yt-dlp installed but python -m yt_dlp failed."
+        }
         Write-Output "installed yt-dlp for python -m yt_dlp"
     } else {
         throw "yt-dlp is missing. Re-run with --install."
@@ -97,6 +111,8 @@ if ($WithPlaywright) {
 
 if (Get-Command rea-video -ErrorAction SilentlyContinue) {
     Write-Output "found rea-video"
+} elseif (Test-PythonCommand -ArgumentList @("-m", "rea_video", "--help")) {
+    Write-Output "found rea-video via python -m rea_video"
 } else {
     Write-Output "rea-video not installed (optional). Add --with-rea to install it."
 }

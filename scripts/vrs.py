@@ -117,6 +117,24 @@ def ytdlp_command() -> list[str]:
     raise VrsError("yt-dlp is not installed. Run scripts/setup.sh --install", 3)
 
 
+def rea_command() -> list[str] | None:
+    found = shutil.which("rea-video")
+    if found:
+        return [found]
+    scripts_dir = Path(sys.executable).resolve().parent
+    for candidate in (
+        scripts_dir / "rea-video",
+        scripts_dir / "rea-video.exe",
+        scripts_dir / "Scripts" / "rea-video.exe",
+    ):
+        if candidate.is_file():
+            return [str(candidate)]
+    probe_proc = run([sys.executable, "-m", "rea_video", "--help"])
+    if probe_proc.returncode == 0:
+        return [sys.executable, "-m", "rea_video"]
+    return None
+
+
 def download_once(url: str, job: Path) -> Path:
     existing = source_path(job)
     meta = read_json(job / "source.json")
@@ -127,13 +145,20 @@ def download_once(url: str, job: Path) -> Path:
         raise VrsError(f"{job} already holds a different URL. Use a new output directory.")
     ytdlp = ytdlp_command()
     dest = str(job / "source.%(ext)s")
+    fmt = (
+        "bv*[aspect_ratio<1][width<=1080][height<=1920]+ba[ext=m4a]"
+        "/bv*[height<=1080]+ba[ext=m4a]"
+        "/bv*[aspect_ratio<1][width<=1080][height<=1920]+ba"
+        "/bv*[height<=1080]+ba"
+        "/b"
+    )
     proc = run(
         [
             *ytdlp,
             "--no-playlist",
             "--restrict-filenames",
             "-f",
-            "bv*[height<=720]+ba/b[height<=720]/b",
+            fmt,
             "--merge-output-format",
             "mp4",
             "-o",
@@ -228,7 +253,70 @@ def select_cells(frames: list[bytes], times: list[float], max_cells: int, dedup:
     return [kept[0], *picked, kept[-1]], dropped + extra
 
 
-def grab_cell(video: Path, time: float, dest: Path, cell: int) -> None:
+def format_timestamp(seconds: float) -> str:
+    total = int(round(max(0.0, seconds)))
+    mins, secs = divmod(total, 60)
+    hours, mins = divmod(mins, 60)
+    if hours:
+        return f"{hours}:{mins:02d}:{secs:02d}"
+    return f"{mins}:{secs:02d}"
+
+
+def stamp_label(path: Path, label: str) -> None:
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+
+        with Image.open(path) as img:
+            base = img.convert("RGBA")
+            overlay = Image.new("RGBA", base.size, (0, 0, 0, 0))
+            draw = ImageDraw.Draw(overlay)
+            try:
+                font = ImageFont.load_default(size=13)
+            except TypeError:
+                font = ImageFont.load_default()
+            bbox = draw.textbbox((0, 0), label, font=font)
+            tw = bbox[2] - bbox[0]
+            th = bbox[3] - bbox[1]
+            pad_x, pad_y = 5, 3
+            draw.rounded_rectangle(
+                (4, 4, 4 + tw + pad_x * 2, 4 + th + pad_y * 2),
+                radius=4,
+                fill=(0, 0, 0, 185),
+            )
+            draw.text((4 + pad_x - bbox[0], 4 + pad_y - bbox[1]), label, font=font, fill=(255, 255, 255, 255))
+            combined = Image.alpha_composite(base, overlay).convert("RGB")
+            combined.save(path, format="JPEG", quality=90)
+        return
+    except Exception:
+        pass
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        return
+    escaped = label.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
+    tmp_out = path.with_suffix(".labeled.jpg")
+    proc = run(
+        [
+            ffmpeg,
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-y",
+            "-i",
+            str(path),
+            "-vf",
+            f"drawtext=text='{escaped}':x=6:y=6:fontsize=14:fontcolor=white:box=1:boxcolor=black@0.72:boxborderw=4",
+            "-frames:v",
+            "1",
+            str(tmp_out),
+        ]
+    )
+    if proc.returncode == 0 and tmp_out.is_file():
+        tmp_out.replace(path)
+    elif tmp_out.is_file():
+        tmp_out.unlink()
+
+
+def grab_cell(video: Path, time: float, dest: Path, cell: int, label: str | None = None) -> None:
     ffmpeg = require_bin("ffmpeg")
     proc = run(
         [
@@ -250,6 +338,8 @@ def grab_cell(video: Path, time: float, dest: Path, cell: int) -> None:
     )
     if proc.returncode != 0:
         raise VrsError(proc.stderr.decode("utf-8", "replace").strip() or f"could not grab {time}")
+    if label:
+        stamp_label(dest, label)
 
 
 def image_size(path: Path) -> tuple[int, int]:
@@ -314,9 +404,10 @@ def build_sheet(video: Path, job: Path, max_cells: int, dedup: float) -> dict:
         images = []
         for order, index in enumerate(indexes, start=1):
             image = root / f"c{order:02d}.jpg"
-            grab_cell(video, times[index], image, 240)
+            label = f"#{order:02d} {format_timestamp(times[index])}"
+            grab_cell(video, times[index], image, 240, label=label)
             images.append(image)
-            cells.append({"index": order, "time": round(times[index], 3)})
+            cells.append({"index": order, "time": round(times[index], 3), "label": label})
         sheet = job / "survey_sheet.jpg"
         tile(images, sheet)
     payload = {
@@ -347,10 +438,10 @@ def cmd_forensics(args: argparse.Namespace) -> int:
     video = source_path(job)
     if video is None:
         raise VrsError(f"no source in {job}. Run acquire first.")
-    rea = shutil.which("rea-video")
+    rea = rea_command()
     if args.dry_run:
-        binary = rea or "rea-video"
-        cmd = [binary, "decompose", str(video), "-o", str(job / "rea")]
+        base = rea or ["rea-video"]
+        cmd = [*base, "decompose", str(video), "-o", str(job / "rea")]
         if args.no_packaging:
             cmd.append("--no-packaging")
         if args.lang:
@@ -363,14 +454,14 @@ def cmd_forensics(args: argparse.Namespace) -> int:
         note = job / "rea"
         note.mkdir(parents=True, exist_ok=True)
         (note / "MISSING.md").write_text(
-            "rea-video is not on PATH. Install it with scripts/setup.sh --with-rea\n"
+            "rea-video is not installed. Install it with scripts/setup.sh --with-rea (or scripts/setup.ps1 --with-rea)\n"
             "Until then, direct from survey_sheet.jpg and references/look-checklist.md.\n",
             encoding="utf-8",
         )
         print("rea-video is not installed. Forensics skipped.", file=sys.stderr)
         return 3
     out = job / "rea"
-    cmd = [rea, "decompose", str(video), "-o", str(out)]
+    cmd = [*rea, "decompose", str(video), "-o", str(out)]
     if args.no_packaging:
         cmd.append("--no-packaging")
     if args.lang:
@@ -385,8 +476,9 @@ def cmd_forensics(args: argparse.Namespace) -> int:
     for rel in ("VIDEO.md", "video/look.md", "video/rhythm.md"):
         path = out / rel
         print(f"  {path}" if path.is_file() else f"  missing {path}")
-    print(f"Then: rea-video review {out}")
-    print(f"Then: rea-video apply-review {out} --by <name>")
+    rea_display = " ".join(rea)
+    print(f"Then: {rea_display} review {out}")
+    print(f"Then: {rea_display} apply-review {out} --by <name>")
     print("Do not open breakdown.json.")
     return 0
 
@@ -460,10 +552,13 @@ def cmd_qa(args: argparse.Namespace) -> int:
         server = httpd
         url = f"http://127.0.0.1:{port}/{html.name}"
     times = [float(part) for part in args.times.split(",") if part.strip()] or [0.0]
+    default_w, default_h = (540, 960) if args.vertical else (1280, 720)
+    width = args.width if args.width is not None else default_w
+    height = args.height if args.height is not None else default_h
     try:
         with sync_playwright() as pw:
             browser = pw.chromium.launch(headless=True)
-            page = browser.new_page(viewport={"width": args.width, "height": args.height})
+            page = browser.new_page(viewport={"width": width, "height": height})
             page.goto(url)
             page.wait_for_load_state("networkidle")
             for time in times:
@@ -511,8 +606,9 @@ def build_parser() -> argparse.ArgumentParser:
     qa.add_argument("--html", help="static HTML file; this command serves it")
     qa.add_argument("-o", "--out", required=True)
     qa.add_argument("--times", default="0", help="comma-separated seconds passed to window.__vrsSeek")
-    qa.add_argument("--width", type=int, default=1280)
-    qa.add_argument("--height", type=int, default=720)
+    qa.add_argument("--width", type=int, default=None, help="viewport width (default 1280, or 540 with --vertical)")
+    qa.add_argument("--height", type=int, default=None, help="viewport height (default 720, or 960 with --vertical)")
+    qa.add_argument("--vertical", action="store_true", help="use 9:16 vertical viewport (540x960) for Shorts/TikTok/Reels")
     qa.set_defaults(func=cmd_qa)
 
     whole = sub.add_parser("run", help="acquire, forensics, then direct")
