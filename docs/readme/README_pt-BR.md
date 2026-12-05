@@ -29,6 +29,10 @@ motion graphics e gravações de tela — baixado uma vez, analisado em quatro e
 
 ## Quatro etapas
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="Pipeline de 4 etapas do VRS: Acquire, Forensics, Direct, QA" width="900" />
+</p>
+
 1. **Acquire:** Baixe uma URL uma única vez com `yt-dlp` ou use um arquivo local para gerar `survey_sheet.jpg`.
 2. **Forensics:** Execute `rea-video decompose` (`--no-packaging` ignora legendas e stickers) e leia `VIDEO.md`, `video/look.md` e `video/rhythm.md`.
 3. **Direct:** Gere o entregável escolhido em linguagem de direção com `references/shot-grammar.md`.
@@ -42,6 +46,16 @@ motion graphics e gravações de tela — baixado uma vez, analisado em quatro e
 | `shoot` | Plano de filmagem | Câmera, lente, iluminação, colorização, ritmo, objetos |
 | `code` | Especificação Remotion / Three.js / HyperFrames | Construir cenas em código e validar com Playwright |
 | `clone` | Fórmula de estilo | Novo vídeo com conteúdo original mantendo estrutura e ritmo |
+
+## Demonstrações
+
+### Comercial → Plano de filmagem e iluminação (`--mode shoot`)
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS gerando diagrama de iluminação em 3 pontos e bloqueio de câmera" width="850" />
+
+### Motion ad → Especificação Remotion / Three.js + Playwright QA (`--mode code`)
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS gerando código Remotion e validando quadros com Playwright QA" width="850" />
 
 ## Começar
 

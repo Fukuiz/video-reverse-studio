@@ -36,6 +36,10 @@ Motion Graphics และวิดีโออัดหน้าจอ — ด�
 
 ## 4 ขั้นตอนการทำงาน
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="แผนภาพ Pipeline 4 ขั้นตอนของ VRS: Acquire, Forensics, Direct, QA" width="900" />
+</p>
+
 1. **Acquire.** ดาวน์โหลดจาก URL ด้วย `yt-dlp` เพียงครั้งเดียว หรือรับไฟล์ในเครื่อง แล้วรวมคีย์เฟรมที่ตัดภาพซ้ำเป็น `survey_sheet.jpg` แผ่นเดียว (เวลาของแต่ละช่องอยู่ใน `survey.json`)
 2. **Forensics.** ส่งไฟล์เข้า `rea-video decompose` (ใส่ `--no-packaging` เพื่อข้ามซับไตเติลและสติกเกอร์) อ่านเฉพาะ `VIDEO.md`, `video/look.md` และ `video/rhythm.md` แล้วทำ Visual Review
 3. **Direct.** แปลงผลลัพธ์เป็นภาษาผู้กำกับตามโหมดที่เลือก โดยอ้างอิง `references/shot-grammar.md`
@@ -51,6 +55,22 @@ Motion Graphics และวิดีโออัดหน้าจอ — ด�
 | `clone` | สูตรสไตล์ (Style Formula) | สร้างคลิปใหม่ด้วยเนื้อหาต้นฉบับทั้งหมด แต่คงโครงสร้าง จังหวะ แสงสี และระบบ Overlay |
 
 > **หลักความถูกต้อง:** โหมด `clone` และพรอมป์ตที่แกะจากคลิปที่ไม่มีสิทธิ์ จะถอดเฉพาะเทคนิคงานภาพ แสง และจังหวะไปใช้กับ **เนื้อหา ตัวละคร บท โลโก้ และเพลงใหม่ทั้งหมด** ไม่คัดลอกต้นฉบับ
+
+## ตัวอย่างผลงาน (Showcases)
+
+ทุกเวิร์กโฟลว์เริ่มจากคลิปอ้างอิงเดียวและคำสั่งเดียวไปยัง AI Coding Agent ของคุณ
+
+### โฆษณา → แผนถ่ายทำและผังไฟจริง (`--mode shoot`)
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS แกะโฆษณาเป็นแผนถ่ายทำจริงพร้อมผังไฟ 3 จุด เลนส์ 35mm และโทนสี" width="850" />
+
+<sub>แปลงคลิปอ้างอิงเป็นผังจัดวางกล้อง ผังไฟ 3 จุด (Key/Fill/Rim) ระยะเลนส์ จังหวะตัด และโทนสีพร้อมถ่ายจริง</sub>
+
+### Motion Ad → โค้ด Remotion / Three.js + Playwright QA (`--mode code`)
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS แกะงาน Motion Graphics เป็นโค้ด Remotion และตรวจสอบเฟรมด้วย Playwright QA" width="850" />
+
+<sub>แปลงงาน Motion Graphics เป็นสเปกโค้ด Remotion / Three.js / HyperFrames พร้อมให้ Playwright แคปตรวจเฟรมพรีวิวอัตโนมัติ</sub>
 
 ## เริ่มต้นใช้งาน
 

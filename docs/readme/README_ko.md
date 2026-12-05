@@ -30,6 +30,10 @@
 
 ## 4단계 파이프라인
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="VRS 4단계 파이프라인: Acquire, Forensics, Direct, QA" width="900" />
+</p>
+
 1. **Acquire:** `yt-dlp`로 URL을 한 번만 다운로드하거나 로컬 파일을 불러와 중복 제거된 키프레임을 `survey_sheet.jpg` 한 장으로 생성합니다.
 2. **Forensics:** `rea-video decompose`를 실행하고(`--no-packaging`으로 자막/스티커 제외 가능), `VIDEO.md`, `video/look.md`, `video/rhythm.md`만 읽어 시각 리뷰를 완료합니다.
 3. **Direct:** `references/shot-grammar.md`를 바탕으로 선택한 모드의 감독 지시서를 작성합니다.
@@ -43,6 +47,16 @@
 | `shoot` | 실사 촬영 블루프린트 | 카메라, 렌즈, 키/필/림 조명 배치, 색보정, 컷 리듬, 소품 |
 | `code` | Remotion / Three.js / HyperFrames 스펙 | 코드 기반 모션/3D 제작 및 Playwright 프리뷰 검증 |
 | `clone` | 스타일 포뮬러 | 구조·톤·리듬·오버레이 시스템을 유지한 완전히 새로운 오리지널 영상 제작 |
+
+## 쇼케이스
+
+### 광고 → 실사 촬영 블루프린트 및 조명 배치도 (`--mode shoot`)
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS 실사 촬영 블루프린트 및 3점 조명 배치도 쇼케이스" width="850" />
+
+### 모션 광고 → Remotion / Three.js 스펙 + Playwright QA (`--mode code`)
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS Remotion 코드 스펙 및 Playwright QA 검증 쇼케이스" width="850" />
 
 ## 시작하기
 

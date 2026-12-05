@@ -29,6 +29,10 @@ motion graphics và quay màn hình — tải một lần, phân tích qua bốn
 
 ## Bốn giai đoạn
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="Quy trình 4 giai đoạn của VRS: Acquire, Forensics, Direct, QA" width="900" />
+</p>
+
 1. **Acquire:** Tải URL một lần bằng `yt-dlp` hoặc dùng file cục bộ, gộp keyframe thành một ảnh `survey_sheet.jpg`.
 2. **Forensics:** Chạy `rea-video decompose` (`--no-packaging` để bỏ qua phụ đề/sticker), đọc `VIDEO.md`, `video/look.md`, `video/rhythm.md`.
 3. **Direct:** Viết tài liệu đạo diễn theo chế độ đã chọn dựa trên `references/shot-grammar.md`.
@@ -42,6 +46,16 @@ motion graphics và quay màn hình — tải một lần, phân tích qua bốn
 | `shoot` | Bản vẽ quay phim | Máy quay, ống kính, sơ đồ ánh sáng, màu sắc, nhịp cắt, đạo cụ |
 | `code` | Đặc tả Remotion / Three.js / HyperFrames | Dựng cảnh bằng mã nguồn và kiểm thử bằng Playwright |
 | `clone` | Công thức phong cách | Tạo video mới với nội dung gốc giữ nguyên cấu trúc và nhịp điệu |
+
+## Minh họa thực tế
+
+### Quảng cáo → Bản vẽ quay phim & sơ đồ ánh sáng (`--mode shoot`)
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS tạo sơ đồ ánh sáng 3 điểm và bản vẽ quay phim" width="850" />
+
+### Motion ad → Đặc tả Remotion / Three.js + Playwright QA (`--mode code`)
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS chuyển motion ad thành mã Remotion và kiểm thử bằng Playwright QA" width="850" />
 
 ## Bắt đầu
 

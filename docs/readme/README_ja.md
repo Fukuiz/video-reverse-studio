@@ -34,6 +34,10 @@
 
 ## 4つのステージ
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="VRS 4ステージパイプライン: Acquire, Forensics, Direct, QA" width="900" />
+</p>
+
 1. **Acquire:** `yt-dlp` でURLを1回ダウンロード（またはローカルファイルを指定）し、キーフレームを1枚の `survey_sheet.jpg` にまとめます（各セルの時刻は `survey.json`）。
 2. **Forensics:** `rea-video decompose` を実行し（`--no-packaging` で字幕・ステッカーを除外可能）、`VIDEO.md`、`video/look.md`、`video/rhythm.md` のみを読み取ってビジュアルレビューを行います。
 3. **Direct:** `references/shot-grammar.md` に沿って、選択したモードのディレクター指示書を作成します。
@@ -49,6 +53,16 @@
 | `clone` | スタイルフォーミュラ | 構成・ルック・リズム・オーバーレイ設計を踏襲した完全オリジナル動画の制作 |
 
 > **オリジナリティ原則:** `clone` モードおよび所有権のないクリップ由来のプロンプトは、演出技法・光・テンポのみを**新しい被写体・セリフ・ロゴ・音楽**へ適用します。
+
+## ショーケース
+
+### CM → 実写撮影ブループリント＆ライティング図（`--mode shoot`）
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS による3点照明図・35mmカメラ配置・カラーパレットの生成例" width="850" />
+
+### モーション広告 → Remotion / Three.js 仕様 + Playwright QA（`--mode code`）
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS による Remotion コード生成と Playwright QA 検証例" width="850" />
 
 ## はじめに
 

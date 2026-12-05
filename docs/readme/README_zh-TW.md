@@ -36,6 +36,10 @@
 
 ## 四個階段
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="VRS 四階段流程：Acquire、Forensics、Direct、QA" width="900" />
+</p>
+
 1. **Acquire（採集）：** 使用 `yt-dlp` 一次下載網址或讀取本機檔案，去重關鍵幀後生成單張 `survey_sheet.jpg`（每格時間戳記於 `survey.json`）。
 2. **Forensics（取證）：** 將影片交給 `rea-video decompose`（加上 `--no-packaging` 可略過字幕與貼紙），僅讀取 `VIDEO.md`、`video/look.md` 與 `video/rhythm.md` 並完成視覺複核。
 3. **Direct（執導）：** 結合 `references/shot-grammar.md`，依所選模式輸出導演級方案。
@@ -51,6 +55,16 @@
 | `clone` | 風格配方 | 全新原創內容重現相同結構、影調、節奏與疊加圖形系統 |
 
 > **原創原則：** `clone` 模式及來自非自有影片的提示詞，僅將技法、光影與節奏套用於**全新主體、對白、標誌與配樂**，絕不複製原片角色、商標或音訊。
+
+## 案例展示
+
+### 廣告片 → 實拍分鏡與燈光藍圖（`--mode shoot`）
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS 將廣告片解析為三點布光圖、35mm 機位與調色盤" width="850" />
+
+### 動態廣告 → Remotion / Three.js 規格 + Playwright QA（`--mode code`）
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS 將動態圖形轉為 Remotion 程式碼並完成 Playwright QA 關鍵幀驗證" width="850" />
 
 ## 快速開始
 

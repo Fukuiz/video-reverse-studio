@@ -29,6 +29,10 @@ motion graphics, dan rekaman layar — cukup unduh sekali, dianalisis dalam empa
 
 ## Empat tahap
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="Alur 4 tahap VRS: Acquire, Forensics, Direct, QA" width="900" />
+</p>
+
 1. **Acquire:** Unduh URL sekali dengan `yt-dlp` atau gunakan file lokal untuk menghasilkan `survey_sheet.jpg`.
 2. **Forensics:** Jalankan `rea-video decompose` (`--no-packaging` melewati subtitle dan stiker) lalu baca `VIDEO.md`, `video/look.md`, dan `video/rhythm.md`.
 3. **Direct:** Tulis deliverable pilihan dalam bahasa sutradara menggunakan `references/shot-grammar.md`.
@@ -42,6 +46,16 @@ motion graphics, dan rekaman layar — cukup unduh sekali, dianalisis dalam empa
 | `shoot` | Cetak biru syuting | Kamera, lensa, tata cahaya, color grade, ritme potong, properti |
 | `code` | Spesifikasi Remotion / Three.js / HyperFrames | Bangun adegan dalam kode dan verifikasi dengan Playwright |
 | `clone` | Formula gaya | Video baru dengan konten orisinal yang menjaga struktur dan ritme |
+
+## Contoh Visual
+
+### Iklan → Cetak biru syuting & tata cahaya (`--mode shoot`)
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS menghasilkan diagram tata cahaya 3 titik dan spesifikasi kamera" width="850" />
+
+### Motion ad → Spesifikasi Remotion / Three.js + Playwright QA (`--mode code`)
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS menghasilkan kode Remotion dan memverifikasi pratinjau dengan Playwright QA" width="850" />
 
 ## Mulai
 

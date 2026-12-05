@@ -36,6 +36,10 @@
 
 ## 四个阶段
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="VRS 四阶段流程：Acquire、Forensics、Direct、QA" width="900" />
+</p>
+
 1. **Acquire（采集）：** 使用 `yt-dlp` 一次性下载链接或读取本地文件，去重关键帧后生成单张 `survey_sheet.jpg`（每格时间戳记录在 `survey.json`）。
 2. **Forensics（取证）：** 将视频交给 `rea-video decompose`（添加 `--no-packaging` 可跳过字幕和贴纸），仅读取 `VIDEO.md`、`video/look.md` 与 `video/rhythm.md` 并完成视觉复核。
 3. **Direct（执导）：** 结合 `references/shot-grammar.md`，按所选模式输出导演级方案。
@@ -51,6 +55,22 @@
 | `clone` | 风格配方 | 全新原创内容复刻同款结构、影调、节奏与叠加图形体系 |
 
 > **原创原则：** `clone` 模式及基于非自有素材提取的提示词，仅迁移工艺、光影与节奏至**全新主体、文案、标志与配乐**，绝不复制原片角色、商标或音频。
+
+## 案例展示
+
+每个工作流都始于一个参考视频与一句给 AI 编程助手的指令。
+
+### 广告片 → 实拍分镜与布光蓝图（`--mode shoot`）
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS 将广告片解析为三点布光图、35mm 镜头机位与调色板" width="850" />
+
+<sub>将任意参考视频转化为可直接进组的机位调度、三点布光图、焦段参数、剪辑节奏与影调锁定。</sub>
+
+### 动态广告 → Remotion / Three.js 规范 + Playwright QA（`--mode code`）
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS 将动态图形转化为 Remotion 代码并完成 Playwright QA 关键帧校验" width="850" />
+
+<sub>将动态图形转为清晰的 Remotion、Three.js 或 HyperFrames 代码，并用 Playwright 自动验证关键帧预览。</sub>
 
 ## 快速开始
 

@@ -29,6 +29,10 @@ Motion Graphics und Bildschirmaufnahmen — einmal geladen, in vier Phasen analy
 
 ## Vier Phasen
 
+<p align="center">
+  <img src="../../docs/assets/readme/pipeline.jpg" alt="VRS 4-Phasen-Pipeline: Acquire, Forensics, Direct, QA" width="900" />
+</p>
+
 1. **Acquire:** URL einmal mit `yt-dlp` laden oder lokale Datei nutzen und deduplizierte Keyframes als `survey_sheet.jpg` speichern.
 2. **Forensics:** `rea-video decompose` ausführen (`--no-packaging` überspringt Untertitel/Sticker) und `VIDEO.md`, `video/look.md`, `video/rhythm.md` auslesen.
 3. **Direct:** Das gewählte Ergebnis mithilfe von `references/shot-grammar.md` in Regie-Sprache verfassen.
@@ -42,6 +46,16 @@ Motion Graphics und Bildschirmaufnahmen — einmal geladen, in vier Phasen analy
 | `shoot` | Dreh-Blueprint | Kamera, Objektiv, Licht-Setup, Color Grading, Schnitt, Requisiten |
 | `code` | Remotion / Three.js / HyperFrames Spec | Szenen in Code bauen und mit Playwright verifizieren |
 | `clone` | Stil-Formel | Neues Video mit Originalinhalten bei gleicher Struktur und Ästhetik |
+
+## Showcases
+
+### Werbespot → Dreh-Blueprint & Licht-Setup (`--mode shoot`)
+
+<img src="../../docs/assets/readme/showcase-shoot.jpg" alt="VRS erstellt einen 3-Punkt-Lichtplan, Kamera-Blocking und Farbpalette" width="850" />
+
+### Motion-Ad → Remotion / Three.js Spec + Playwright QA (`--mode code`)
+
+<img src="../../docs/assets/readme/showcase-code-qa.jpg" alt="VRS generiert Remotion-Code und prüft Keyframes automatisch mit Playwright QA" width="850" />
 
 ## Erste Schritte
 

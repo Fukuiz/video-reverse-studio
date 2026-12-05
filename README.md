@@ -36,6 +36,10 @@ It covers **live action, ads, product reviews, film clips, AI video, 2D/3D anima
 
 ## Four stages
 
+<p align="center">
+  <img src="docs/assets/readme/pipeline.jpg" alt="VRS 4-Stage Pipeline: 01 Acquire (yt-dlp once, survey_sheet.jpg + survey.json), 02 Forensics (rea-video decompose, VIDEO.md, look.md, rhythm.md), 03 Direct (prompt, shoot, code, clone), 04 QA (Playwright preview QA)." width="900" />
+</p>
+
 1. **Acquire.** Download a URL once with `yt-dlp`, or take a local file. Deduped keyframes become one `survey_sheet.jpg` (cell timestamps are recorded in `survey.json`).
 2. **Forensics.** Pass the local clip to `rea-video decompose` (add `--no-packaging` to skip subtitles and stickers). Read only `VIDEO.md`, `video/look.md`, and `video/rhythm.md`, then complete the visual review.
 3. **Direct.** Write the chosen deliverable in director language using `references/shot-grammar.md`.
@@ -51,6 +55,22 @@ It covers **live action, ads, product reviews, film clips, AI video, 2D/3D anima
 | `clone` | Style Formula | A brand-new video with original content matching the structure, grade, rhythm, and overlay system |
 
 > **Originality rule:** `clone` mode—and prompts derived from clips you do not own—carry craft, lighting, and pacing onto **new subjects, dialogue, logos, and music**. Never copy protected characters, branding, or audio.
+
+## Showcases
+
+Each workflow starts from a single reference clip and one instruction to your coding agent.
+
+### Commercial → Live-action shooting blueprint (`--mode shoot`)
+
+<img src="docs/assets/readme/showcase-shoot.jpg" alt="Your coding agent asks VRS to reverse a commercial into a live-action shooting blueprint. VRS generates a top-down 3-point lighting plot (3200K key, cool fill, rim, 35mm dolly), lens spec, cut rhythm, and color palette." width="850" />
+
+<sub>Turn any reference clip into set-ready camera blocking, a 3-point lighting plot, lens choice, cut rhythm, and grade lock.</sub>
+
+### Motion ad → Remotion / Three.js spec + Playwright QA (`--mode code`)
+
+<img src="docs/assets/readme/showcase-code-qa.jpg" alt="Your coding agent asks VRS to turn a motion ad into a Remotion spec and verify the preview. VRS generates motion code and runs Playwright QA across keyframes t=0.0s, 1.5s, and 3.0s with all frames passing." width="850" />
+
+<sub>Translate motion graphics into clean Remotion, Three.js, or HyperFrames code and verify keyframes automatically with Playwright QA.</sub>
 
 ## Get started
 
