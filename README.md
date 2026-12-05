@@ -1,63 +1,94 @@
-# video-reverse-studio
+<div align="center">
 
-Skill เดียวสำหรับแกะวิดีโอทุกประเภท แล้วส่งมอบงานผู้กำกับได้ 4 แบบ โดยดาวน์โหลดคลิปครั้งเดียว
+<img src="docs/assets/vrs-logo.jpg" alt="VRS: Video Reverse Studio logo" width="160">
 
-ใช้กับภาพถ่ายจริง โฆษณา รีวิวสินค้า คลิปภาพยนตร์ AI video แอนิเมชัน 2D/3D motion graphics และวิดีโออัดหน้าจอ
+# VRS: Video Reverse Studio
 
-ผู้จัดทำ: Fukuiz
+**Reverse any video in one pass. Ship director-level deliverables.**
 
-## ทำอะไรใน 4 ขั้น
+One skill for live action, ads, product reviews, film clips, AI video, 2D/3D animation,<br />
+motion graphics, and screen recordings — downloaded once, analyzed in four stages.
 
-1. **Acquire.** โหลดจาก URL ด้วย yt-dlp ครั้งเดียว หรือรับไฟล์ในเครื่อง แล้วรวมคีย์เฟรมที่ตัดภาพซ้ำแล้วเป็นรูปเดียว `survey_sheet.jpg`
-2. **Forensics.** ส่งไฟล์นั้นเข้า `rea-video decompose` ใส่ `--no-packaging` ได้เมื่อไม่ต้องการแกะซับและสติกเกอร์ จากนั้นอ่านแค่ `VIDEO.md`, `video/look.md`, `video/rhythm.md` แล้วทำ visual review
-3. **Direct.** แปลงเป็นภาษาผู้กำกับตามโหมดที่เลือก
-4. **QA.** ใช้ Playwright แคปภาพพรีวิว เซิร์ฟเวอร์ dev ผ่าน `scripts/with_server.py`
+[![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
+[![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](LICENSE)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Agents](https://img.shields.io/badge/agents-Antigravity%20%7C%20Codex%20%7C%20Claude%20Code%20%7C%20Cursor-1f2937?style=flat-square)](#install-for-ai-coding-agents)
 
-## โหมดส่งมอบ
+<sub>**English** · [ไทย](docs/readme/README_th.md) · [简体中文](docs/readme/README_zh.md) · [繁體中文](docs/readme/README_zh-TW.md) · [日本語](docs/readme/README_ja.md) · [한국어](docs/readme/README_ko.md) · [Tiếng Việt](docs/readme/README_vi.md) · [Español](docs/readme/README_es.md) · [Français](docs/readme/README_fr.md) · [Deutsch](docs/readme/README_de.md) · [Português (Brasil)](docs/readme/README_pt-BR.md) · [Bahasa Indonesia](docs/readme/README_id.md)</sub>
 
-| โหมด | ได้ไฟล์ | ใช้เมื่อ |
+<br />
+
+<a href="#get-started"><img alt="Get started" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="https://github.com/Fukuiz/video-reverse-studio/issues"><img alt="Issues & Feedback" src="https://img.shields.io/badge/Issues%20%26%20Feedback-5865F2?style=for-the-badge&logo=github&logoColor=white" height="40"></a> <a href="https://x.com/intent/follow?screen_name=Fukuizzz"><img alt="Follow Fukuiz on X" src="https://img.shields.io/badge/Follow%20%40Fukuizzz%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
+
+<br /><br />
+
+<img src="docs/assets/readme/hero.jpg" alt="Your coding agent asks VRS to reverse a clip into a director prompt pack. VRS extracts keyframes, look lock, and cut rhythm in one pass, and prepares Playwright QA." width="1000" />
+
+<sub>VRS reversing a reference clip for an AI coding agent — contact sheet, look lock, cut rhythm, and director deliverables in one pass.</sub>
+
+</div>
+
+## What VRS does
+
+See a shot, pacing, or visual style in a video that you want to study or recreate? Ask your AI coding agent to analyze it with **VRS (Video Reverse Studio)**. It downloads the clip once, extracts deduped keyframes into a single contact sheet, runs video forensics, and translates everything into actionable director deliverables.
+
+It covers **live action, ads, product reviews, film clips, AI video, 2D/3D animation, motion graphics, and screen recordings**.
+
+## Four stages
+
+1. **Acquire.** Download a URL once with `yt-dlp`, or take a local file. Deduped keyframes become one `survey_sheet.jpg` (cell timestamps are recorded in `survey.json`).
+2. **Forensics.** Pass the local clip to `rea-video decompose` (add `--no-packaging` to skip subtitles and stickers). Read only `VIDEO.md`, `video/look.md`, and `video/rhythm.md`, then complete the visual review.
+3. **Direct.** Write the chosen deliverable in director language using `references/shot-grammar.md`.
+4. **QA.** Capture preview screenshots with Playwright. Dev servers are managed cleanly through `scripts/with_server.py`.
+
+## Deliverable modes
+
+| Mode | Output | Best for |
 |---|---|---|
-| `prompt` | AI Video Prompt Pack | จะเอาไปใส่ Veo, Sora, Kling, Runway, Seedance, Hailuo, MiniMax |
-| `shoot` | แผนถ่ายทำ | จะถ่ายจริง: มุม เลนส์ ผังไฟ เกรด จังหวะตัด พร็อพ |
-| `code` | สเปก Remotion / Three.js / HyperFrames | จะเขียนโค้ดแอนิเมชัน แล้วให้ Playwright ตรวจพรีวิว |
-| `clone` | สูตรสไตล์ | จะทำคลิปใหม่ด้วยเนื้อหาต้นฉบับทั้งเรื่อง โครง จังหวะ แสงสี เสียง และกราฟิกซ้อน |
+| `prompt` | AI Video Prompt Pack | Veo, Sora, Kling, Runway, Seedance, Hailuo, MiniMax |
+| `shoot` | Shooting Blueprint | Live-action camera, lens, key/fill/rim lighting plot, grade, cut rhythm, props |
+| `code` | Remotion / Three.js / HyperFrames Spec | Building motion/3D scenes in code and verifying previews with Playwright |
+| `clone` | Style Formula | A brand-new video with original content matching the structure, grade, rhythm, and overlay system |
 
-โหมด `clone` และพรอมป์ตจากคลิปที่ไม่มีสิทธิ์ ถอดสูตรงานภาพไปใส่เรื่องใหม่ ไม่ก๊อปตัวละคร โลโก้ บท หรือเพลงต้นทาง
+> **Originality rule:** `clone` mode—and prompts derived from clips you do not own—carry craft, lighting, and pacing onto **new subjects, dialogue, logos, and music**. Never copy protected characters, branding, or audio.
 
-## ติดตั้ง
+## Get started
 
-ต้องมี **Python 3.12** (รุ่นที่ skill นี้รองรับร่วมกับ rea-video), ffmpeg และ ffprobe
+### Prerequisites
 
-macOS / Linux:
+- **Python 3.12** (supported runtime paired with `rea-video`)
+- **ffmpeg** and **ffprobe**
+
+**macOS / Linux:**
 
 ```bash
 bash scripts/setup.sh
-bash scripts/setup.sh --install          # ติดตั้ง yt-dlp ถ้ายังไม่มี
-bash scripts/setup.sh --with-rea         # ติดตั้ง rea-video จาก GitHub
-bash scripts/setup.sh --with-playwright  # ติดตั้ง Playwright และ Chromium
+bash scripts/setup.sh --install          # install yt-dlp if missing
+bash scripts/setup.sh --with-rea         # install rea-video from GitHub
+bash scripts/setup.sh --with-playwright  # install Playwright and Chromium
 ```
 
-Windows (PowerShell):
+**Windows (PowerShell):**
 
 ```powershell
 .\scripts\setup.ps1
-.\scripts\setup.ps1 --install          # ติดตั้ง yt-dlp ถ้ายังไม่มี
-.\scripts\setup.ps1 --with-rea         # ติดตั้ง rea-video จาก GitHub
-.\scripts\setup.ps1 --with-playwright  # ติดตั้ง Playwright และ Chromium
+.\scripts\setup.ps1 --install          # install yt-dlp if missing
+.\scripts\setup.ps1 --with-rea         # install rea-video from GitHub
+.\scripts\setup.ps1 --with-playwright  # install Playwright and Chromium
 ```
 
-ตัวสคริปต์เรียกใช้ `py -3.12` ให้อัตโนมัติ ไม่ใช้ sudo และไม่ขอ API key
+The setup scripts automatically invoke `py -3.12` on Windows, require no `sudo`, and never ask for API keys.
 
-### ติดตั้งใช้งานกับ AI Coding Agents (รองรับ Antigravity, Codex, Claude Code, Cursor)
+### Install for AI coding agents
 
-โคลนโฟลเดอร์ที่มี `SKILL.md` ไปวางตามตำแหน่งของเอเจนต์ที่ใช้ได้เลย:
+Clone this repository into your agent's skills directory:
 
-- **Antigravity:** `~/.gemini/config/skills/video-reverse-studio` *(หรือระดับโปรเจกต์ `.agents/skills/video-reverse-studio`)*
-- **Codex:** `~/.codex/skills/video-reverse-studio` *(หรือ `.agents/skills/video-reverse-studio`)*
+- **Antigravity:** `~/.gemini/config/skills/video-reverse-studio` *(or workspace `.agents/skills/video-reverse-studio`)*
+- **Codex:** `~/.codex/skills/video-reverse-studio` *(or `.agents/skills/video-reverse-studio`)*
 - **Claude Code:** `~/.claude/skills/video-reverse-studio`
-- **Cursor:** `~/.cursor/skills/video-reverse-studio` *(หรือระดับโปรเจกต์ `.cursor/skills/video-reverse-studio`)*
+- **Cursor:** `~/.cursor/skills/video-reverse-studio` *(or workspace `.cursor/skills/video-reverse-studio`)*
 
-ตัวอย่างโคลนติดตั้งทันที:
+Quick install:
 
 ```bash
 # Antigravity (global)
@@ -70,13 +101,15 @@ git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.codex/skills/vid
 git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.claude/skills/video-reverse-studio
 ```
 
-## ตัวอย่าง
+## Examples
+
+Run the full pipeline from a URL:
 
 ```bash
 python3 scripts/vrs.py run "https://example.com/clip.mp4" -o out/job --mode prompt --no-packaging
 ```
 
-ไฟล์ในเครื่อง ไม่ต้องโหลดซ้ำ:
+Or run stage-by-stage on a local file without re-downloading:
 
 ```bash
 python3 scripts/vrs.py acquire ./clip.mp4 -o out/job
@@ -84,115 +117,62 @@ python3 scripts/vrs.py forensics out/job --no-packaging
 python3 scripts/vrs.py direct out/job --mode shoot
 ```
 
-พรีวิว HTML:
+Inspect an HTML preview with Playwright QA:
 
 ```bash
 python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job/qa
 ```
 
-เปิด `survey_sheet.jpg` ใบเดียว พอสำหรับเห็นทั้งคลิป เวลาของแต่ละช่องอยู่ใน `survey.json`
+Open `survey_sheet.jpg` once to inspect the entire clip. Exact cell timestamps are stored in `survey.json`.
 
-## โครงสร้าง
+## Repository structure
 
-```
+```text
 SKILL.md
 README.md
 LICENSE
 NOTICE
 THIRD_PARTY_LICENSES/
-scripts/vrs.py
-scripts/with_server.py
-scripts/setup.sh
-scripts/setup.ps1
-references/shot-grammar.md
-references/look-checklist.md
-references/qa-patterns.md
-references/output-modes.md
+docs/
+  assets/
+  readme/
+scripts/
+  vrs.py
+  with_server.py
+  setup.sh
+  setup.ps1
+references/
+  shot-grammar.md
+  look-checklist.md
+  qa-patterns.md
+  output-modes.md
 ```
 
-`SKILL.md` คือคู่มือที่เอเจนต์อ่าน ทั้งไฟล์ไม่เกิน 150 บรรทัด รายละเอียดอยู่ที่ `references/` และถูกเปิดเฉพาะขั้นที่ต้องใช้
+`SKILL.md` is the concise agent instruction file (under 150 lines). Detailed references in `references/` are loaded only at the stage where they are needed.
 
-## ลิขสิทธิ์และการดัดแปลง
+## Star history
 
-งานนี้ใช้ Apache-2.0 เพื่อให้รวมต้นทาง MIT และ Apache-2.0 ได้ รายละเอียดรายไฟล์อยู่ใน `NOTICE`
+<a href="https://www.star-history.com/?repos=Fukuiz%2Fvideo-reverse-studio&amp;type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Fukuiz%2Fvideo-reverse-studio&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Fukuiz%2Fvideo-reverse-studio&amp;type=date" />
+    <img alt="VRS GitHub star history" src="https://api.star-history.com/chart?repos=Fukuiz%2Fvideo-reverse-studio&amp;type=date" />
+  </picture>
+</a>
 
-| ต้นทาง | สัญญา | ไฟล์ลิขสิทธิ์ในรีโป |
+## License & Credits
+
+Author: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz))
+
+Licensed under **Apache-2.0** to cleanly combine MIT and Apache-2.0 upstream components. See [NOTICE](NOTICE) for file-by-file attribution.
+
+| Upstream | License | License file in repo |
 |---|---|---|
-| rea-video, Copyright 2026 JuneYaooo | Apache-2.0 | `THIRD_PARTY_LICENSES/rea-video-APACHE-2.0.txt` |
-| watch, Copyright (c) 2026 Bradley Bonanno | MIT | `THIRD_PARTY_LICENSES/claude-video-MIT.txt` |
-| cinematic-skills, Copyright (c) 2026 AustinZ21 | MIT | `THIRD_PARTY_LICENSES/cinematic-skills-MIT.txt` |
-| webapp-testing จาก anthropics/skills | Apache-2.0 | `THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt` |
+| rea-video, Copyright 2026 JuneYaooo | Apache-2.0 | [`THIRD_PARTY_LICENSES/rea-video-APACHE-2.0.txt`](THIRD_PARTY_LICENSES/rea-video-APACHE-2.0.txt) |
+| watch, Copyright (c) 2026 Bradley Bonanno | MIT | [`THIRD_PARTY_LICENSES/claude-video-MIT.txt`](THIRD_PARTY_LICENSES/claude-video-MIT.txt) |
+| cinematic-skills, Copyright (c) 2026 AustinZ21 | MIT | [`THIRD_PARTY_LICENSES/cinematic-skills-MIT.txt`](THIRD_PARTY_LICENSES/cinematic-skills-MIT.txt) |
+| webapp-testing from anthropics/skills | Apache-2.0 | [`THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt`](THIRD_PARTY_LICENSES/anthropics-webapp-testing-APACHE-2.0.txt) |
 
-เครดิตโครงสร้างช็อตของ Adrian Punk (`@AdrianPunk115`) อยู่ใน `NOTICE` และ `references/shot-grammar.md`
+Shot-grammar credit to Adrian Punk (`@AdrianPunk115`) is recorded in [NOTICE](NOTICE) and [`references/shot-grammar.md`](references/shot-grammar.md).
 
-ไฟล์ที่เขียนใหม่: `SKILL.md`, `README.md`, `scripts/vrs.py`, `scripts/setup.sh`, `scripts/setup.ps1`, และไฟล์ใน `references/`
-
-ไฟล์ที่คัดมาโดยไม่แก้: `scripts/with_server.py` จาก webapp-testing และไฟล์ลิขสิทธิ์ทั้งสี่ใน `THIRD_PARTY_LICENSES/`
-
-อย่า commit คลิปอ้างอิง รูปแคปจาก YouTube, `.env`, หรือคุกกี้ `.gitignore` ดักไว้แล้ว
-
----
-
-# video-reverse-studio
-
-One skill that reverses any video and returns one of four director deliverables. The clip is downloaded once.
-
-It covers live action, ads, product reviews, film clips, AI video, 2D and 3D animation, motion graphics, and screen recordings.
-
-Author: Fukuiz
-
-## Four stages
-
-1. **Acquire.** Download a URL once with yt-dlp, or take a local file. Deduped keyframes become one `survey_sheet.jpg`.
-2. **Forensics.** Pass that file to `rea-video decompose`. `--no-packaging` skips subtitles and stickers. Read only `VIDEO.md`, `video/look.md`, and `video/rhythm.md`, then do the visual review.
-3. **Direct.** Write the chosen mode in director language.
-4. **QA.** Screenshot the preview with Playwright. A dev server goes through `scripts/with_server.py`.
-
-## Modes
-
-| Mode | File | Use |
-|---|---|---|
-| `prompt` | AI Video Prompt Pack | Veo, Sora, Kling, Runway, Seedance, Hailuo, MiniMax |
-| `shoot` | Shooting blueprint | Real camera, lens, lighting plot, grade, cut rhythm, props |
-| `code` | Remotion / Three.js / HyperFrames spec | Build the picture in code and check it with Playwright |
-| `clone` | Style formula | A new video. Same structure, grade, rhythm, and overlay system. Original content. |
-
-`clone`, and prompts for a clip you do not own, carry craft onto a new story. They do not copy characters, logos, dialogue, or music.
-
-## Install
-
-**Python 3.12**, ffmpeg, and ffprobe.
-
-```bash
-bash scripts/setup.sh
-bash scripts/setup.sh --install
-bash scripts/setup.sh --with-rea
-bash scripts/setup.sh --with-playwright
-```
-
-```powershell
-.\scripts\setup.ps1
-.\scripts\setup.ps1 --install
-.\scripts\setup.ps1 --with-rea
-.\scripts\setup.ps1 --with-playwright
-```
-
-Compatible with **Antigravity**, **Codex**, **Claude Code**, and **Cursor** — clone into your agent's skills directory:
-
-- **Antigravity:** `~/.gemini/config/skills/video-reverse-studio` (or workspace `.agents/skills/video-reverse-studio`)
-- **Codex:** `~/.codex/skills/video-reverse-studio` (or `.agents/skills/video-reverse-studio`)
-- **Claude Code:** `~/.claude/skills/video-reverse-studio`
-- **Cursor:** `~/.cursor/skills/video-reverse-studio` (or `.cursor/skills/video-reverse-studio`)
-
-## Example
-
-```bash
-python3 scripts/vrs.py run "./clip.mp4" -o out/job --mode prompt --no-packaging
-python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5 -o out/job/qa
-```
-
-Open `survey_sheet.jpg` once. Cell times are in `survey.json`.
-
-## License
-
-Apache-2.0. Upstream notices, the Adrian Punk credit, and the list of modified files are in `NOTICE`. Do not commit reference videos, YouTube frame grabs, `.env` files, or cookie jars.
+> Do not commit reference videos, YouTube frame grabs, `.env` files, or cookie jars — `.gitignore` is configured to block them.

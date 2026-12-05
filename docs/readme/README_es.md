@@ -1,0 +1,58 @@
+<div align="center">
+
+<img src="../../docs/assets/vrs-logo.jpg" alt="VRS: Video Reverse Studio logo" width="160">
+
+# VRS: Video Reverse Studio
+
+**Analiza cualquier video en una sola pasada. Entrega resultados nivel director.**
+
+Una sola skill para acción real, anuncios, reseñas, clips de cine, video IA, animación 2D/3D,<br />
+motion graphics y grabaciones de pantalla — descargado una vez, analizado en cuatro etapas.
+
+[![GitHub stars](https://img.shields.io/github/stars/Fukuiz/video-reverse-studio?style=flat-square&logo=github)](https://github.com/Fukuiz/video-reverse-studio/stargazers)
+[![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-f4c430?style=flat-square)](../../LICENSE)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+
+<sub>[English](../../README.md) · [ไทย](README_th.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Tiếng Việt](README_vi.md) · **Español** · [Français](README_fr.md) · [Deutsch](README_de.md) · [Português (Brasil)](README_pt-BR.md) · [Bahasa Indonesia](README_id.md)</sub>
+
+<br />
+
+<a href="#empezar"><img alt="Empezar" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="https://github.com/Fukuiz/video-reverse-studio/issues"><img alt="Issues & Feedback" src="https://img.shields.io/badge/Issues%20%26%20Feedback-5865F2?style=for-the-badge&logo=github&logoColor=white" height="40"></a> <a href="https://x.com/intent/follow?screen_name=Fukuizzz"><img alt="Follow Fukuiz on X" src="https://img.shields.io/badge/Follow%20%40Fukuizzz%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white" height="40"></a>
+
+<br /><br />
+
+<img src="../../docs/assets/readme/hero.jpg" alt="VRS analizando un video de referencia para un agente de programación" width="1000" />
+
+<sub>VRS analizando un clip de referencia para un agente de IA — hoja de contacto, look lock, ritmo de corte y entregables de dirección.</sub>
+
+</div>
+
+## Cuatro etapas
+
+1. **Acquire:** Descarga una URL una vez con `yt-dlp` o usa un archivo local para generar `survey_sheet.jpg`.
+2. **Forensics:** Ejecuta `rea-video decompose` (`--no-packaging` omite subtítulos y stickers) y lee `VIDEO.md`, `video/look.md` y `video/rhythm.md`.
+3. **Direct:** Redacta el entregable elegido en lenguaje de dirección con `references/shot-grammar.md`.
+4. **QA:** Captura vistas previas con Playwright mediante `scripts/with_server.py`.
+
+## Modos de entrega
+
+| Modo | Salida | Uso ideal |
+|---|---|---|
+| `prompt` | AI Video Prompt Pack | Veo, Sora, Kling, Runway, Seedance, Hailuo, MiniMax |
+| `shoot` | Plano de rodaje | Cámara, lente, esquema de iluminación, etalonaje, ritmo y utilería |
+| `code` | Especificación Remotion / Three.js / HyperFrames | Crear escenas en código y verificar con Playwright |
+| `clone` | Fórmula de estilo | Nuevo video con contenido original manteniendo estructura, color y ritmo |
+
+## Empezar
+
+Requisitos: **Python 3.12**, **ffmpeg**, **ffprobe**.
+
+```bash
+bash scripts/setup.sh --with-rea --with-playwright
+```
+
+```powershell
+.\scripts\setup.ps1 --with-rea --with-playwright
+```
+
+Autor: **Fukuiz** ([X @Fukuizzz](https://x.com/Fukuizzz)) · Licencia **Apache-2.0** · Ver [NOTICE](../../NOTICE).
