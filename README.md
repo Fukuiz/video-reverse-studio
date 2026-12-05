@@ -40,16 +40,35 @@ bash scripts/setup.sh --with-playwright  # ติดตั้ง Playwright แ�
 Windows (PowerShell):
 
 ```powershell
-py -3.12 .\scripts\setup.ps1
-py -3.12 .\scripts\setup.ps1 --install
+.\scripts\setup.ps1
+.\scripts\setup.ps1 --install          # ติดตั้ง yt-dlp ถ้ายังไม่มี
+.\scripts\setup.ps1 --with-rea         # ติดตั้ง rea-video จาก GitHub
+.\scripts\setup.ps1 --with-playwright  # ติดตั้ง Playwright และ Chromium
 ```
 
-ตัวสคริปต์ไม่ใช้ sudo และไม่ขอ API key
+ตัวสคริปต์เรียกใช้ `py -3.12` ให้อัตโนมัติ ไม่ใช้ sudo และไม่ขอ API key
 
-ใส่ skill นี้ให้เอเจนต์โดยชี้ไปที่โฟลเดอร์ที่มี `SKILL.md` เช่น
+### ติดตั้งใช้งานกับ AI Coding Agents (รองรับ Antigravity, Codex, Claude Code, Cursor)
 
-- Claude Code: `~/.claude/skills/video-reverse-studio`
-- Cursor: `.cursor/skills/video-reverse-studio`
+โคลนโฟลเดอร์ที่มี `SKILL.md` ไปวางตามตำแหน่งของเอเจนต์ที่ใช้ได้เลย:
+
+- **Antigravity:** `~/.gemini/config/skills/video-reverse-studio` *(หรือระดับโปรเจกต์ `.agents/skills/video-reverse-studio`)*
+- **Codex:** `~/.codex/skills/video-reverse-studio` *(หรือ `.agents/skills/video-reverse-studio`)*
+- **Claude Code:** `~/.claude/skills/video-reverse-studio`
+- **Cursor:** `~/.cursor/skills/video-reverse-studio` *(หรือระดับโปรเจกต์ `.cursor/skills/video-reverse-studio`)*
+
+ตัวอย่างโคลนติดตั้งทันที:
+
+```bash
+# Antigravity (global)
+git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.gemini/config/skills/video-reverse-studio
+
+# Codex
+git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.codex/skills/video-reverse-studio
+
+# Claude Code
+git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.claude/skills/video-reverse-studio
+```
 
 ## ตัวอย่าง
 
@@ -152,10 +171,18 @@ bash scripts/setup.sh --with-playwright
 ```
 
 ```powershell
-py -3.12 .\scripts\setup.ps1
+.\scripts\setup.ps1
+.\scripts\setup.ps1 --install
+.\scripts\setup.ps1 --with-rea
+.\scripts\setup.ps1 --with-playwright
 ```
 
-Point your agent at the folder that contains `SKILL.md`.
+Compatible with **Antigravity**, **Codex**, **Claude Code**, and **Cursor** — clone into your agent's skills directory:
+
+- **Antigravity:** `~/.gemini/config/skills/video-reverse-studio` (or workspace `.agents/skills/video-reverse-studio`)
+- **Codex:** `~/.codex/skills/video-reverse-studio` (or `.agents/skills/video-reverse-studio`)
+- **Claude Code:** `~/.claude/skills/video-reverse-studio`
+- **Cursor:** `~/.cursor/skills/video-reverse-studio` (or `.cursor/skills/video-reverse-studio`)
 
 ## Example
 
