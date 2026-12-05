@@ -76,6 +76,12 @@ Each workflow starts from a single reference clip and one instruction to your co
 
 <sub>Translate motion graphics into clean Remotion, Three.js, or HyperFrames code and verify keyframes automatically with Playwright QA.</sub>
 
+### 2D/3D Cartoon Short (9:16) → Style-clone formula (`--mode clone` + `--vertical`)
+
+<img src="docs/assets/readme/showcase-clone.jpg" alt="Your coding agent asks VRS to reverse a 9:16 cartoon Short into a style-clone formula with no subtitles. VRS extracts character proportions, 4 lighting moods (day, indoor, golden, night), look lock palette, and verifies vertical 9:16 previews." width="850" />
+
+<sub>Reverse any stylized 2D/3D animation or vertical Short into character grammar, lighting moods, DOF lock, and pacing — ready to build brand-new original stories with zero copied assets.</sub>
+
 ## Get started
 
 ### Prerequisites
@@ -127,6 +133,16 @@ git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.claude/skills/vi
 
 ## Examples
 
+### Ask your coding agent directly
+
+No need to memorize CLI flags — just paste a link or local clip path into **Antigravity, Codex, Claude Code, or Cursor**:
+
+- *"Use VRS to reverse this clip into an AI video prompt pack (`--mode prompt`) for Veo and Kling."*
+- *"Reverse this commercial into a live-action shooting blueprint (`--mode shoot`) with lighting plot and lens notes."*
+- *"Reverse this 9:16 cartoon Short into a style-clone formula (`--mode clone`, no subtitles) and verify vertical previews with `--vertical`."*
+
+### Or run the CLI directly
+
 Run the full pipeline from a URL:
 
 ```bash
@@ -141,10 +157,11 @@ python3 scripts/vrs.py forensics out/job --no-packaging
 python3 scripts/vrs.py direct out/job --mode shoot
 ```
 
-Inspect an HTML preview with Playwright QA:
+Inspect an HTML preview with Playwright QA (add `--vertical` for 9:16 Shorts/TikTok/Reels):
 
 ```bash
 python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job/qa
+python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 --vertical -o out/job/qa
 ```
 
 Open `survey_sheet.jpg` once to inspect the entire clip. Exact cell timestamps are stored in `survey.json`.

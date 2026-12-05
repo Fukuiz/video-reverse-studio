@@ -76,6 +76,12 @@ Motion Graphics และวิดีโออัดหน้าจอ — ด�
 
 <sub>แปลงงาน Motion Graphics เป็นสเปกโค้ด Remotion / Three.js / HyperFrames พร้อมให้ Playwright แคปตรวจเฟรมพรีวิวอัตโนมัติ</sub>
 
+### การ์ตูน 2D/3D แนวตั้ง (9:16) → สูตรสไตล์สำหรับทำเรื่องใหม่ (`--mode clone` + `--vertical`)
+
+<img src="../../docs/assets/readme/showcase-clone.jpg" alt="VRS แกะคลิปการ์ตูน 9:16 เป็นสูตรสไตล์ 4 โหมดแสง (Day, Indoor, Golden, Night) พร้อมสัดส่วนตัวละครและตรวจพรีวิวแนวตั้ง" width="850" />
+
+<sub>ถอดสูตรสไตล์การ์ตูน 2D/3D และคลิปแนวตั้ง 9:16 ทั้งสัดส่วนตัวละคร แสง 4 โหมด พาเลตต์สี DOF และจังหวะเล่าเรื่อง เพื่อนำไปสร้างเรื่องราวใหม่ 100% โดยไม่คัดลอกต้นฉบับ</sub>
+
 ## เริ่มต้นใช้งาน
 
 ### สิ่งที่ต้องมี
@@ -127,6 +133,16 @@ git clone https://github.com/Fukuiz/video-reverse-studio.git ~/.claude/skills/vi
 
 ## ตัวอย่างการใช้งาน
 
+### สั่งงาน AI Coding Agent ด้วยภาษาคนได้เลย
+
+ไม่ต้องจำคำสั่ง CLI — แค่โยนลิงก์หรือไฟล์คลิปให้ **Antigravity, Codex, Claude Code หรือ Cursor** แล้วพิมพ์สั่งตรงๆ เช่น:
+
+- *"ใช้ VRS แกะคลิปนี้เป็น AI Video Prompt Pack (`--mode prompt`) สำหรับเอาไป Gen ใน Veo / Kling"*
+- *"แกะโฆษณานี้เป็นแผนถ่ายทำจริง (`--mode shoot`) ขอผังไฟ ระยะเลนส์ และจังหวะตัดต่อ"*
+- *"แกะคลิปการ์ตูน Short แนวตั้ง 9:16 นี้ด้วย VRS เป็นสูตรสไตล์ (`--mode clone`) ไม่เอาซับ แล้วตรวจพรีวิวแนวตั้งด้วย `--vertical`"*
+
+### หรือรันผ่าน CLI โดยตรง
+
 รันครบทุกขั้นตอนจาก URL:
 
 ```bash
@@ -141,10 +157,11 @@ python3 scripts/vrs.py forensics out/job --no-packaging
 python3 scripts/vrs.py direct out/job --mode shoot
 ```
 
-ตรวจพรีวิว HTML ด้วย Playwright QA:
+ตรวจพรีวิว HTML ด้วย Playwright QA (เติม `--vertical` สำหรับงานแนวตั้ง 9:16 Shorts/TikTok/Reels):
 
 ```bash
 python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job/qa
+python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 --vertical -o out/job/qa
 ```
 
 เปิด `survey_sheet.jpg` เพียงใบเดียวเพื่อดูภาพรวมทั้งคลิป เวลาของแต่ละช่องอยู่ใน `survey.json`
