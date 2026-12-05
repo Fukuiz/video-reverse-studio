@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="../../docs/assets/vrs-logo.jpg" alt="VRS: Video Reverse Studio logo" width="160">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/vrs-logo-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="../../docs/assets/vrs-logo-light.png">
+  <img src="../../docs/assets/vrs-logo-light.png" alt="VRS: Video Reverse Studio logo" width="340">
+</picture>
 
 # VRS: Video Reverse Studio
 
@@ -148,24 +152,25 @@ python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job
 ## โครงสร้างโปรเจกต์
 
 ```text
-SKILL.md
-README.md
-LICENSE
-NOTICE
-THIRD_PARTY_LICENSES/
-docs/
-  assets/
-  readme/
-scripts/
-  vrs.py
-  with_server.py
-  setup.sh
-  setup.ps1
-references/
-  shot-grammar.md
-  look-checklist.md
-  qa-patterns.md
-  output-modes.md
+video-reverse-studio/
+├── SKILL.md                    คู่มือหลักสำหรับเอเจนต์ (< 150 บรรทัด)
+├── README.md                   ภาพรวม ตัวอย่างผลงาน และวิธีเริ่มต้น
+├── scripts/
+│   ├── vrs.py                  CLI หลักของไปป์ไลน์ (acquire, forensics, direct, qa, run)
+│   ├── with_server.py          ตัวจัดการ dev server สำหรับ Playwright QA
+│   ├── setup.sh                สคริปต์ติดตั้งบน macOS / Linux
+│   └── setup.ps1               สคริปต์ติดตั้งบน Windows PowerShell
+├── references/                 เปิดอ่านเฉพาะขั้นตอนที่จำเป็น
+│   ├── shot-grammar.md         ภาษาผู้กำกับ: กล้อง เลนส์ แสง จังหวะ ทิศทางภาพ
+│   ├── look-checklist.md       เช็กลิสต์ทำ Visual Review ร่วมกับ rea-video
+│   ├── qa-patterns.md          แนวทางตรวจพรีวิวด้วย Playwright QA
+│   └── output-modes.md         เทมเพลตผลลัพธ์ (prompt, shoot, code, clone)
+├── docs/
+│   ├── assets/                 โลโก้ แผนภาพ และภาพ Showcase ของ README
+│   └── readme/                 ไฟล์ README แปลครบ 11 ภาษา
+├── THIRD_PARTY_LICENSES/       ไฟล์ลิขสิทธิ์ต้นทางที่เก็บรักษาไว้ครบถ้วน
+├── NOTICE                      รายละเอียดเครดิตและการดัดแปลงรายไฟล์
+└── LICENSE                     Apache-2.0
 ```
 
 `SKILL.md` คือคู่มือหลักสำหรับเอเจนต์ (ไม่เกิน 150 บรรทัด) ส่วนไฟล์ใน `references/` จะถูกเปิดอ่านเฉพาะขั้นตอนที่จำเป็น

@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="../../docs/assets/vrs-logo.jpg" alt="VRS: Video Reverse Studio logo" width="160">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../docs/assets/vrs-logo-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="../../docs/assets/vrs-logo-light.png">
+  <img src="../../docs/assets/vrs-logo-light.png" alt="VRS: Video Reverse Studio logo" width="340">
+</picture>
 
 # VRS: Video Reverse Studio
 
@@ -146,24 +150,25 @@ python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job
 ## 仓库结构
 
 ```text
-SKILL.md
-README.md
-LICENSE
-NOTICE
-THIRD_PARTY_LICENSES/
-docs/
-  assets/
-  readme/
-scripts/
-  vrs.py
-  with_server.py
-  setup.sh
-  setup.ps1
-references/
-  shot-grammar.md
-  look-checklist.md
-  qa-patterns.md
-  output-modes.md
+video-reverse-studio/
+├── SKILL.md                    智能体指令文档（< 150 行）
+├── README.md                   项目概览、案例展示与快速开始
+├── scripts/
+│   ├── vrs.py                  流水线 CLI（acquire / forensics / direct / qa / run）
+│   ├── with_server.py          Playwright QA 开发服务器管理脚本
+│   ├── setup.sh                macOS / Linux 环境安装
+│   └── setup.ps1               Windows PowerShell 环境安装
+├── references/                 按阶段按需加载
+│   ├── shot-grammar.md         机位、焦段、布光、节奏与视线方向规范
+│   ├── look-checklist.md       配合 rea-video 的视觉复核清单
+│   ├── qa-patterns.md          Playwright 预览质检模式
+│   └── output-modes.md         四种交付模式模板（prompt / shoot / code / clone）
+├── docs/
+│   ├── assets/                 README Logo、流程图与案例展示图
+│   └── readme/                 11 种语言翻译版 README
+├── THIRD_PARTY_LICENSES/       保留的上游开源协议文本
+├── NOTICE                      逐文件归属与修改说明
+└── LICENSE                     Apache-2.0
 ```
 
 ## Star history

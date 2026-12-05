@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="docs/assets/vrs-logo.jpg" alt="VRS: Video Reverse Studio logo" width="160">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/vrs-logo-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/vrs-logo-light.png">
+  <img src="docs/assets/vrs-logo-light.png" alt="VRS: Video Reverse Studio logo" width="340">
+</picture>
 
 # VRS: Video Reverse Studio
 
@@ -145,27 +149,28 @@ python3 scripts/vrs.py qa --html out/job/preview.html --times 0,1.5,3 -o out/job
 
 Open `survey_sheet.jpg` once to inspect the entire clip. Exact cell timestamps are stored in `survey.json`.
 
-## Repository structure
+## Repository layout
 
 ```text
-SKILL.md
-README.md
-LICENSE
-NOTICE
-THIRD_PARTY_LICENSES/
-docs/
-  assets/
-  readme/
-scripts/
-  vrs.py
-  with_server.py
-  setup.sh
-  setup.ps1
-references/
-  shot-grammar.md
-  look-checklist.md
-  qa-patterns.md
-  output-modes.md
+video-reverse-studio/
+├── SKILL.md                    agent instructions (< 150 lines)
+├── README.md                   overview, showcases, and quick start
+├── scripts/
+│   ├── vrs.py                  pipeline CLI (acquire, forensics, direct, qa, run)
+│   ├── with_server.py          dev-server lifecycle wrapper for Playwright QA
+│   ├── setup.sh                macOS / Linux setup
+│   └── setup.ps1               Windows PowerShell setup
+├── references/                 loaded on demand per stage
+│   ├── shot-grammar.md         camera, lens, lighting, rhythm, screen direction
+│   ├── look-checklist.md       visual review checklist for rea-video
+│   ├── qa-patterns.md          Playwright preview QA patterns
+│   └── output-modes.md         deliverable templates (prompt, shoot, code, clone)
+├── docs/
+│   ├── assets/                 logo, pipeline diagram, and showcases for README
+│   └── readme/                 11 translated READMEs
+├── THIRD_PARTY_LICENSES/       preserved upstream license texts
+├── NOTICE                      file-by-file attributions and changes
+└── LICENSE                     Apache-2.0
 ```
 
 `SKILL.md` is the concise agent instruction file (under 150 lines). Detailed references in `references/` are loaded only at the stage where they are needed.
